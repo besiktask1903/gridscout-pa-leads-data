@@ -1,78 +1,78 @@
 {
-  "updated": "2026-12-06T15:20:05Z",
-  "count": 676,
+  "updated": "2026-12-06T23:58:28Z",
+  "count": 694,
   "candidates": [
     {
+      "context": "facebook.com",
+      "first_seen": "2026-12-06",
+      "group": "",
       "id": "https://www.facebook.com/groups/414789659364036/posts/2368276634015319",
-      "url": "https://www.facebook.com/groups/414789659364036/posts/2368276634015319",
-      "title": "www.mattandterrysauto.com AWD 4cyl gas saver Over 100 ...",
+      "last_seen": "2026-12-06",
+      "posted": "",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
+      "queries": [
+        "site:facebook.com/groups (\"price to compare\" OR \"rate to compare\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "hard_exclusion": true,
+        "host": true,
+        "keyword": true,
+        "lead": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
+        "version": "5f787456e9bb"
+      },
       "snippet": "Purchase Price : $10,990.00 5.24%,^ 7.63% comparison rate - A comparison rate schedule is available on our website. Comparison Rate of 7.45% p.a based on a 7",
       "source": "Facebook",
+      "title": "www.mattandterrysauto.com AWD 4cyl gas saver Over 100 ...",
+      "url": "https://www.facebook.com/groups/414789659364036/posts/2368276634015319"
+    },
+    {
       "context": "facebook.com",
-      "group": "",
-      "posted": "",
       "first_seen": "2026-12-06",
+      "group": "Pennsylvanians Against Data Centers",
+      "id": "https://www.facebook.com/groups/1538853390503668/posts/1810152536707084",
       "last_seen": "2026-12-06",
+      "posted": "2026-12-05",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"price to compare\" OR \"rate to compare\") Pennsylvania"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": true,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": false,
-        "hard_exclusion": true,
-        "version": "5f787456e9bb"
-      },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
-    },
-    {
-      "id": "https://www.facebook.com/groups/1423680092095392/posts/1849528939510503",
-      "url": "https://www.facebook.com/groups/1423680092095392/posts/1849528939510503",
-      "title": "some people are going door to door saying they are raising ...",
-      "snippet": "Someone claiming to be from your electric company tells you he or she needs to see your most recent bill to fix a problem with your account. It's partial scam.",
-      "source": "Facebook",
-      "context": "facebook.com",
-      "group": "Las Vegas NM Local Connect",
-      "posted": "2026-12-05",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "queries": [
-        "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")"
-      ],
-      "rules": {
-        "accepted": false,
-        "semantic_accepted": false,
+        "pennsylvania": false,
         "reason": "geography",
-        "host": true,
-        "keyword": true,
-        "pennsylvania": false,
-        "lead": false,
-        "hard_exclusion": true,
+        "semantic_accepted": false,
         "version": "5f787456e9bb"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
-    },
-    {
-      "id": "https://www.facebook.com/groups/1538853390503668/posts/1810152536707084",
-      "url": "https://www.facebook.com/groups/1538853390503668/posts/1810152536707084",
-      "title": "https://www.pennlive.com/news/2026/12/with-winter-approaching-pa ...",
       "snippet": "Pa. sees double-digit electric price hikes … rate hike this week. PPL announced a 10.3% rate hike starting earlier this week on December 1st.",
       "source": "Facebook",
+      "title": "https://www.pennlive.com/news/2026/12/with-winter-approaching-pa ...",
+      "url": "https://www.facebook.com/groups/1538853390503668/posts/1810152536707084"
+    },
+    {
+      "id": "https://www.facebook.com/groups/992313871330019/posts/2261928451035215",
+      "url": "https://www.facebook.com/groups/992313871330019/posts/2261928451035215",
+      "title": "Yajuan Liu on Facebook: \"How does our KT-C10UR handheld ultrasound compare with a conventional cart-based system? - Price: fa…\"",
+      "snippet": "# Yajuan Liu on Facebook: \"How does our KT-C10UR handheld ultrasound compare with a conventional cart-based system? - Price: fa…\"\n\nHow does our KT-C10UR handheld ultrasound compare with a conventional cart-based system?\n\n- Price: factory-direct, a fraction of cart system cost\n\n- Portability: handhel…",
+      "source": "Facebook",
       "context": "facebook.com",
-      "group": "Pennsylvanians Against Data Centers",
-      "posted": "2026-12-05",
+      "group": "The Haseebs Ultrasound Official",
+      "posted": "2026-12-03",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
       "queries": [
@@ -81,18 +81,18 @@
       "rules": {
         "accepted": false,
         "semantic_accepted": false,
-        "reason": "geography",
+        "reason": "keyword",
         "host": true,
-        "keyword": true,
+        "keyword": false,
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
         "source": "rules",
-        "reason": "geography"
+        "reason": "keyword"
       }
     },
     {
@@ -118,7 +118,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -127,34 +127,65 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/6409996152437054/posts/28409419342068086",
-      "url": "https://www.facebook.com/groups/6409996152437054/posts/28409419342068086",
-      "title": "Why are Alabama Power rates almost double the national average?",
-      "snippet": "Alabama's residential electricity rate is roughly 16–17¢ per kWh for energy alone, but the all-inclusive bill works out to about 17–29¢ per kWh",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "Alabama Power Corruption",
-      "posted": "2026-12-06",
       "first_seen": "2026-12-06",
+      "group": "Alabama Power Corruption",
+      "id": "https://www.facebook.com/groups/6409996152437054/posts/28409419342068086",
       "last_seen": "2026-12-06",
+      "posted": "2026-12-06",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": true,
         "host": true,
         "keyword": true,
+        "lead": false,
         "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
+        "version": "5f787456e9bb"
+      },
+      "snippet": "Alabama's residential electricity rate is roughly 16–17¢ per kWh for energy alone, but the all-inclusive bill works out to about 17–29¢ per kWh",
+      "source": "Facebook",
+      "title": "Why are Alabama Power rates almost double the national average?",
+      "url": "https://www.facebook.com/groups/6409996152437054/posts/28409419342068086"
+    },
+    {
+      "id": "https://www.facebook.com/groups/ulocalpittsburgh/posts/3609058205938039",
+      "url": "https://www.facebook.com/groups/ulocalpittsburgh/posts/3609058205938039",
+      "title": "What is your Pennsylvania story?",
+      "snippet": "People feel connected to Pennsylvania because of their personal experiences, shared community, and the state's unique characteristics. The connection is often",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "u local Pittsburgh",
+      "posted": "2026-12-02",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups (\"price to compare\" OR \"rate to compare\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
         "source": "rules",
-        "reason": "geography"
+        "reason": "keyword"
       }
     },
     {
@@ -180,7 +211,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -211,7 +242,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -220,66 +251,35 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/896893857696995/posts/2087760971943605",
-      "url": "https://www.facebook.com/groups/896893857696995/posts/2087760971943605",
-      "title": "Veteran owned plumbing services in Pittsburgh - Facebook",
-      "snippet": "OUR SERVICES INCLUDE: ✓ Residential & commercial plumbing ✓ Kitchen & bathroom renovations ✓ Water heater installation & replacement ✓",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "Pittsburgh Services Needed",
-      "posted": "2026-12-05",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "queries": [
-        "site:facebook.com/groups/896893857696995 (\"electric bill\" OR \"gas bill\" OR \"supplier\" OR \"rate\")"
-      ],
-      "rules": {
-        "accepted": false,
-        "semantic_accepted": false,
-        "reason": "keyword",
-        "host": true,
-        "keyword": false,
-        "pennsylvania": true,
-        "lead": false,
-        "hard_exclusion": true,
-        "version": "5f787456e9bb"
-      },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "keyword"
-      }
-    },
-    {
-      "id": "https://www.facebook.com/groups/892315424158107/posts/29547034558259478",
-      "url": "https://www.facebook.com/groups/892315424158107/posts/29547034558259478",
-      "title": "Utility Bill Assistance at Dave Wells today!!' Get Information!!! Go‼️",
-      "snippet": "Need help paying your gas and electricity bills? Join the Utility Assistance Fair and connect with representatives from various organizations to",
-      "source": "Facebook",
-      "context": "facebook.com",
       "group": "MRYE - Memphis Raise Your Expectations Commerce In Culture",
-      "posted": "2026-12-05",
-      "first_seen": "2026-12-06",
+      "id": "https://www.facebook.com/groups/892315424158107/posts/29547034558259478",
       "last_seen": "2026-12-06",
+      "posted": "2026-12-05",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": false,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": false,
-        "hard_exclusion": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "5f787456e9bb"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "Need help paying your gas and electricity bills? Join the Utility Assistance Fair and connect with representatives from various organizations to",
+      "source": "Facebook",
+      "title": "Utility Bill Assistance at Dave Wells today!!' Get Information!!! Go‼️",
+      "url": "https://www.facebook.com/groups/892315424158107/posts/29547034558259478"
     },
     {
       "id": "https://www.facebook.com/groups/1274280313935477/posts/1920509999312502",
@@ -304,7 +304,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -313,35 +313,35 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/940571979945857/posts/2078439586159085",
-      "url": "https://www.facebook.com/groups/940571979945857/posts/2078439586159085",
-      "title": "The reality of high electric bills - Facebook",
-      "snippet": "Conservation Voters of Pennsylvania. 17w · Public · Electric bills are rising because utilities are spending big and profiting big. We need",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "True facts",
-      "posted": "2026-12-05",
       "first_seen": "2026-12-06",
+      "group": "True facts",
+      "id": "https://www.facebook.com/groups/940571979945857/posts/2078439586159085",
       "last_seen": "2026-12-06",
+      "posted": "2026-12-05",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": false,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": true,
-        "hard_exclusion": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "5f787456e9bb"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "Conservation Voters of Pennsylvania. 17w · Public · Electric bills are rising because utilities are spending big and profiting big. We need",
+      "source": "Facebook",
+      "title": "The reality of high electric bills - Facebook",
+      "url": "https://www.facebook.com/groups/940571979945857/posts/2078439586159085"
     },
     {
       "id": "https://www.facebook.com/groups/356281794856802/posts/2653246275160331",
@@ -366,7 +366,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -397,7 +397,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -428,69 +428,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
-      },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "keyword"
-      }
-    },
-    {
-      "id": "https://www.facebook.com/groups/896893857696995/posts/2087359838650385",
-      "url": "https://www.facebook.com/groups/896893857696995/posts/2087359838650385",
-      "title": "Pittsburgh handyman flooring tile painting electrical - Facebook",
-      "snippet": "Hey Pittsburgh! We are RTZ. We buy homes and we need great rehab crews to work with us. Painters. Flooring crews. Drywall pros. Demo teams.",
-      "source": "Facebook",
-      "context": "facebook.com",
-      "group": "Pittsburgh Services Needed",
-      "posted": "2026-12-04",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "queries": [
-        "site:facebook.com/groups/896893857696995 (\"electric bill\" OR \"gas bill\" OR \"supplier\" OR \"rate\")"
-      ],
-      "rules": {
-        "accepted": false,
-        "semantic_accepted": false,
-        "reason": "keyword",
-        "host": true,
-        "keyword": false,
-        "pennsylvania": true,
-        "lead": false,
-        "hard_exclusion": true,
-        "version": "5f787456e9bb"
-      },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "keyword"
-      }
-    },
-    {
-      "id": "https://www.facebook.com/groups/pennsylvaniaphotos/posts/4633396136930752",
-      "url": "https://www.facebook.com/groups/pennsylvaniaphotos/posts/4633396136930752",
-      "title": "Pennsylvania Photography with Uncovering PA - Facebook",
-      "snippet": "Longwood Gardens is a 1100+ acre botanical gardens located in Kennett Square in beautiful and historic Chester County Pennsylvania Merry",
-      "source": "Facebook",
-      "context": "facebook.com",
-      "group": "",
-      "posted": "2026-12-06",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "queries": [
-        "site:facebook.com/groups (\"price to compare\" OR \"rate to compare\") Pennsylvania"
-      ],
-      "rules": {
-        "accepted": false,
-        "semantic_accepted": false,
-        "reason": "keyword",
-        "host": true,
-        "keyword": false,
-        "pennsylvania": true,
-        "lead": false,
-        "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -521,12 +459,74 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/pennsylvaniaphotos/posts/4633396136930752",
+      "url": "https://www.facebook.com/groups/pennsylvaniaphotos/posts/4633396136930752",
+      "title": "Pennsylvania Photography with Uncovering PA - Facebook",
+      "snippet": "Longwood Gardens is a 1100+ acre botanical gardens located in Kennett Square in beautiful and historic Chester County Pennsylvania Merry",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "",
+      "posted": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups (\"price to compare\" OR \"rate to compare\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "c849d43d5831"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/2350406885413177/posts/2658960597891136",
+      "url": "https://www.facebook.com/groups/2350406885413177/posts/2658960597891136",
+      "title": "Pennsylvania Data Center Resistance | Is your electric bill getting ...",
+      "snippet": "Is your electric bill getting easier to pay? Didn't think so. Now Microsoft is racing to build power- hungry AI data centers.",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Pennsylvania Data Center Resistance",
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "intent",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": false,
+        "version": "c849d43d5831"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "intent"
       }
     },
     {
@@ -552,7 +552,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -583,7 +583,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -615,7 +615,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -647,7 +647,39 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "intent"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/550595501718847/posts/29603047582713586",
+      "url": "https://www.facebook.com/groups/550595501718847/posts/29603047582713586",
+      "title": "Nick Rhodes on Facebook: \"If you didn't see, utility rates are going up all across PA. Locally, Met Ed +4% and PPL +10%..... M…\"",
+      "snippet": "# Nick Rhodes on Facebook: \"If you didn't see, utility rates are going up all across PA. Locally, Met Ed +4% and PPL +10%..... M…\"\n\nIf you didn't see, utility rates are going up all across PA. \n\nLocally, Met Ed +4% and PPL +10%.....\n\nMany are already struggling and this puts the pinch on even more. …",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Pittsburgh Entrepreneurs and Business Owners",
+      "posted": "2026-12-02",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")",
+        "site:facebook.com/groups (\"price to compare\" OR \"rate to compare\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "intent",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": false,
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -678,7 +710,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -687,14 +719,45 @@
       }
     },
     {
+      "context": "facebook.com",
+      "first_seen": "2026-12-06",
+      "group": "My NYSEG bill doubled",
       "id": "https://www.facebook.com/groups/1120088696482322/posts/1694647569026429",
-      "url": "https://www.facebook.com/groups/1120088696482322/posts/1694647569026429",
-      "title": "Monroe Energy Council on Facebook: \"Germany's record power price spike this week hit during dark, windless days, after it shut its last …\"",
+      "last_seen": "2026-12-06",
+      "posted": "2026-12-05",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
+      "queries": [
+        "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "hard_exclusion": true,
+        "host": true,
+        "keyword": true,
+        "lead": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
+        "version": "5f787456e9bb"
+      },
       "snippet": "# Monroe Energy Council on Facebook: \"Germany's record power price spike this week hit during dark, windless days, after it shut its last …\"\n\nGermany's record power price spike this week hit during dark, windless days, after it shut its last reactors. New York ratepayers should take note: firm nucle…",
       "source": "Facebook",
+      "title": "Monroe Energy Council on Facebook: \"Germany's record power price spike this week hit during dark, windless days, after it shut its last …\"",
+      "url": "https://www.facebook.com/groups/1120088696482322/posts/1694647569026429"
+    },
+    {
+      "id": "https://www.facebook.com/groups/1029810517766038/posts/2412470482833361",
+      "url": "https://www.facebook.com/groups/1029810517766038/posts/2412470482833361",
+      "title": "Mark Aguilar on Facebook: \"Do you have high electricity bill and looking for lower rate message me or go my info on flyer\"",
+      "snippet": "# Mark Aguilar on Facebook: \"Do you have high electricity bill and looking for lower rate message me or go my info on flyer\"\n\nDo you have high electricity bill and looking for lower rate message me or go my info on flyer\n\n[Image: May be an image of text]\n\n- Author: Mark Aguilar\n- Group: pulga 956 mc…",
+      "source": "Facebook",
       "context": "facebook.com",
-      "group": "My NYSEG bill doubled",
-      "posted": "2026-12-05",
+      "group": "pulga 956 mcallen edinburg pharr san juan alamo donna weslaco",
+      "posted": "2026-11-30",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
       "queries": [
@@ -707,45 +770,14 @@
         "host": true,
         "keyword": true,
         "pennsylvania": false,
-        "lead": false,
-        "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "lead": true,
+        "hard_exclusion": false,
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "geography"
-      }
-    },
-    {
-      "id": "https://www.facebook.com/groups/149524792401016/posts/2042671639752979",
-      "url": "https://www.facebook.com/groups/149524792401016/posts/2042671639752979",
-      "title": "Maryland homeowners do have real ways to lower t",
-      "snippet": "The average Maryland homeowner pays $250 monthly for electricity right now. Here's what that same bill will cost as rates continue rising: ⚠️ Next Year:",
-      "source": "Facebook",
-      "context": "facebook.com",
-      "group": "Montgomery County Maryland",
-      "posted": "2026-12-05",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "queries": [
-        "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")"
-      ],
-      "rules": {
-        "accepted": false,
-        "semantic_accepted": false,
-        "reason": "intent",
-        "host": true,
-        "keyword": true,
-        "pennsylvania": true,
-        "lead": false,
-        "hard_exclusion": true,
-        "version": "5f787456e9bb"
-      },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "intent"
       }
     },
     {
@@ -771,7 +803,100 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/896893857696995/posts/2084524812267221",
+      "url": "https://www.facebook.com/groups/896893857696995/posts/2084524812267221",
+      "title": "Karis Prado on Facebook: \"Two very different faces of the same coin: Pittsburgh flippers are seeing strong 2026 numbers. Meanw…\"",
+      "snippet": "# Karis Prado on Facebook: \"Two very different faces of the same coin: Pittsburgh flippers are seeing strong 2026 numbers. Meanw…\"\n\nTwo very different faces of the same coin: Pittsburgh flippers are seeing strong 2026 numbers. Meanwhile, contractors doing the actual work have it harder, with materia…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Pittsburgh Services Needed",
+      "posted": "2026-12-01",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups/896893857696995 (\"electric bill\" OR \"gas bill\" OR \"supplier\" OR \"rate\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "c849d43d5831"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/896893857696995/posts/2087760971943605",
+      "url": "https://www.facebook.com/groups/896893857696995/posts/2087760971943605",
+      "title": "Josh Schwartz on Facebook: \"Veteran owned plumbing services in Pittsburgh 🇺🇸 IRON PATRIOT PLUMBING LLC 🇺🇸 VETERAN OWNED • BUILT …\"",
+      "snippet": "# Josh Schwartz on Facebook: \"Veteran owned plumbing services in Pittsburgh 🇺🇸 IRON PATRIOT PLUMBING LLC 🇺🇸 VETERAN OWNED • BUILT …\"\n\nVeteran owned plumbing services in Pittsburgh\n🇺🇸 IRON PATRIOT PLUMBING LLC 🇺🇸\n\nVETERAN OWNED • BUILT WITH INTEGRITY\n\n☎️ CALL 412-906-4991 ☎️\n\nLooking for a reliable p…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Pittsburgh Services Needed",
+      "posted": "2026-12-05",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups/896893857696995 (\"electric bill\" OR \"gas bill\" OR \"supplier\" OR \"rate\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "c849d43d5831"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/453353528124367/posts/27059278917105133",
+      "url": "https://www.facebook.com/groups/453353528124367/posts/27059278917105133",
+      "title": "John Donna Derbas on Facebook: \"Did anyone ever compare the CO2 hockey stick vs China’s manufacturing?\"",
+      "snippet": "- Don Gander: Are you saying that I need to thank CHINA for doing most of the heavy lifting to restore CO2 levels to normal??? This is embarrassing........\n  - Scott Simmons: Stuart Gregory That's not real data.\n  - Scott Simmons: Jürgen Weckwerth That's fabricated. This is accurate. Both raw and bi…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Climate Change Debate",
+      "posted": "2026-11-30",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups (\"price to compare\" OR \"rate to compare\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -802,7 +927,131 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1295689731562977/posts/1860078175124127",
+      "url": "https://www.facebook.com/groups/1295689731562977/posts/1860078175124127",
+      "title": "Jan Cornett on Facebook: \"⛽ JAN’S ROAD REPORT Real places. Real prices. Let’s compare notes! 🚨 GAS PRICE CHECK! 🚨 Wait a minut…\"",
+      "snippet": "# Jan Cornett on Facebook: \"⛽ JAN’S ROAD REPORT Real places. Real prices. Let’s compare notes! 🚨 GAS PRICE CHECK! 🚨 Wait a minut…\"\n\n⛽ JAN’S ROAD REPORT\nReal places. Real prices. Let’s compare notes!\n\n🚨 GAS PRICE CHECK! 🚨\n\nWait a minute… I just spotted gasoline for $3.19 in Carrollton, KY! 👀\n\nMeanwhi…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "𝕌𝕟𝕕𝕖𝕣𝕕𝕠𝕘 ℕ𝕒𝕥𝕚𝕠𝕟𖥧",
+      "posted": "2026-12-02",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups (\"price to compare\" OR \"rate to compare\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "c849d43d5831"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/896893857696995/posts/2087359838650385",
+      "url": "https://www.facebook.com/groups/896893857696995/posts/2087359838650385",
+      "title": "Hakuna Matatta on Facebook: \"Pittsburgh handyman flooring tile painting electrical Looking for work. I do flooring, tile, finish …\"",
+      "snippet": "# Hakuna Matatta on Facebook: \"Pittsburgh handyman flooring tile painting electrical Looking for work. I do flooring, tile, finish …\"\n\nPittsburgh handyman flooring tile painting electrical\nLooking for work. I do flooring, tile, finish drywall, painting, basic electrical work such as install gfci, fa…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Pittsburgh Services Needed",
+      "posted": "2026-12-04",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups/896893857696995 (\"electric bill\" OR \"gas bill\" OR \"supplier\" OR \"rate\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "c849d43d5831"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/tourtravelagency/posts/29612354548376939",
+      "url": "https://www.facebook.com/groups/tourtravelagency/posts/29612354548376939",
+      "title": "Gopesh Kalia on Facebook: \"✈️ Fly from Paris to Rome on December 16 – Compare the Best Airfares! 🇫🇷➡️🇮🇹 Planning a winter getaw…\"",
+      "snippet": "🌟 Why Search & Book With Us?\n\n✅ Instant Price Comparison: View real-time schedules and fares across major and budget airlines in one place.\n✅ Zero Hidden Fees: 100% free search utility with no extra markups—book directly at the official airline or partner rate.\n✅ Flexible & Transparent: Compare fare…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Travel & Tour Operator Agency",
+      "posted": "2026-12-02",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups (\"price to compare\" OR \"rate to compare\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "c849d43d5831"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/204226356936403/posts/2052376345454719",
+      "url": "https://www.facebook.com/groups/204226356936403/posts/2052376345454719",
+      "title": "Free Solar Program for Macungie, Alburtis, and Emmaus Residents ...",
+      "snippet": "Yes — Pennsylvania offers state incentives like grants, loans, and net metering, plus you can use the 30% federal tax credit for home solar.",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Macungie, Alburtis, Emmaus Area",
+      "posted": "2026-12-01",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -833,12 +1082,106 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/fixingyorkpa/posts/3913712335449081",
+      "url": "https://www.facebook.com/groups/fixingyorkpa/posts/3913712335449081",
+      "title": "Every year they increase the cost. It's already to expensive. We need ...",
+      "snippet": "It's already to expensive. We need to protest together to stop this. Your electric prices just increased in Pennsylvania. Here's how much.",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Fixing York PA",
+      "posted": "2026-12-01",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")",
+        "site:facebook.com/groups (\"price to compare\" OR \"rate to compare\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "intent",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "c849d43d5831"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "intent"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/armstrongcountydems/posts/4512826145713040",
+      "url": "https://www.facebook.com/groups/armstrongcountydems/posts/4512826145713040",
+      "title": "Eugene A. DePasquale on Facebook: \"Pennsylvanians shouldn’t shoulder ⬆️electric bills as billion-dollar corporations expand data center…\"",
+      "snippet": "# Eugene A. DePasquale on Facebook: \"Pennsylvanians shouldn’t shoulder ⬆️electric bills as billion-dollar corporations expand data center…\"\n\nPennsylvanians shouldn’t shoulder ⬆️electric bills as billion-dollar corporations expand data centers & drive ⬆️electricity demand. We must protect consumers, …",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Armstrong County Democrats",
+      "posted": "2026-11-29",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": false,
+        "version": "c849d43d5831"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/556880753806741/posts/1141756325319178",
+      "url": "https://www.facebook.com/groups/556880753806741/posts/1141756325319178",
+      "title": "Erie Watch & Alerts ⚠️ - Facebook",
+      "snippet": "ERIENEWSNOW.COM · Electric Bills to Rise for Many Customers in Pennsylvania · Pennsylvania residential electric customers will",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Erie Watch & Alerts",
+      "posted": "2026-11-30",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "c849d43d5831"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
       }
     },
     {
@@ -864,7 +1207,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -895,7 +1238,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -904,14 +1247,45 @@
       }
     },
     {
+      "context": "facebook.com",
+      "first_seen": "2026-12-06",
+      "group": "Culpeper Community Uncensored",
       "id": "https://www.facebook.com/groups/culpeperuncensored/posts/1945093916530361",
-      "url": "https://www.facebook.com/groups/culpeperuncensored/posts/1945093916530361",
-      "title": "Culpeper Community Uncensored - Facebook",
+      "last_seen": "2026-12-06",
+      "posted": "2026-12-05",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
+      "queries": [
+        "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "hard_exclusion": true,
+        "host": true,
+        "keyword": true,
+        "lead": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
+        "version": "5f787456e9bb"
+      },
       "snippet": "How the arguments of a forgotten founding father torpedoed an unconstitutional energy tax.",
       "source": "Facebook",
+      "title": "Culpeper Community Uncensored - Facebook",
+      "url": "https://www.facebook.com/groups/culpeperuncensored/posts/1945093916530361"
+    },
+    {
+      "id": "https://www.facebook.com/groups/2022120111596248/posts/2600664603741793",
+      "url": "https://www.facebook.com/groups/2022120111596248/posts/2600664603741793",
+      "title": "Charles Brogden on Facebook: \"Quick question for NJ & PA homeowners… Did you know you can go solar with $0 down and $0 out of pock…\"",
+      "snippet": "# Charles Brogden on Facebook: \"Quick question for NJ & PA homeowners… Did you know you can go solar with $0 down and $0 out of pock…\"\n\nQuick question for NJ & PA homeowners…\n\nDid you know you can go solar with $0 down and $0 out of pocket? And get a system that's built to cover your electric bill?\n…",
+      "source": "Facebook",
       "context": "facebook.com",
-      "group": "Culpeper Community Uncensored",
-      "posted": "2026-12-05",
+      "group": "Point Pleasant Boro, Beach & Bay Head Neighborhood Group",
+      "posted": "2026-12-02",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
       "queries": [
@@ -926,7 +1300,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -935,19 +1309,113 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/uncensoredscny/posts/40556040587344178",
-      "url": "https://www.facebook.com/groups/uncensoredscny/posts/40556040587344178",
-      "title": "BettyJane Stevens on Facebook: \"New York electricity prices remain among highest in nation, data show NEW YORK- New York households …\"",
-      "snippet": "# BettyJane Stevens on Facebook: \"New York electricity prices remain among highest in nation, data show NEW YORK- New York households …\"\n\nNew York electricity prices remain among highest in nation, data show\n\nNEW YORK- New York households paid an average of 28.42 cents per kilowatt-hour for electric…",
+      "id": "https://www.facebook.com/groups/149524792401016/posts/2042671639752979",
+      "url": "https://www.facebook.com/groups/149524792401016/posts/2042671639752979",
+      "title": "Cesar E Behrens on Facebook: \"😂 Be honest… would you dance like this if someone cut your electric bill? 💃⚡ This reel from solarpan…\"",
+      "snippet": "## Comments\n\n- Cesar E Behrens: Be honest 😅 if someone cut your electric bill in half, would you be dancing too? Drop a 🔥 if yes, or 😐 if your bill is already low. Maryland homeowners — I'm curious! [...] # Cesar E Behrens on Facebook: \"😂 Be honest… would you dance like this if someone cut your elec…",
       "source": "Facebook",
       "context": "facebook.com",
-      "group": "UNCENSORED SULLIVAN COUNTY NEW YORK NEWS and POLITICS",
+      "group": "Montgomery County Maryland",
       "posted": "2026-12-05",
       "first_seen": "2026-12-06",
       "last_seen": "2026-12-06",
       "queries": [
+        "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")"
+      ],
+      "rules": {
+        "accepted": true,
+        "semantic_accepted": true,
+        "reason": "accepted",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": true,
+        "lead": true,
+        "hard_exclusion": false,
+        "version": "c849d43d5831",
+        "freshness": "fresh"
+      },
+      "production": {
+        "accepted": true,
+        "source": "rules",
+        "reason": "accepted"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/985153748542614/posts/3239499643108002",
+      "url": "https://www.facebook.com/groups/985153748542614/posts/3239499643108002",
+      "title": "Bryan Kuhn on Facebook: \"When are we all gonna stop calling solar a scam and let a stand up company help you out with these b…\"",
+      "snippet": "# Bryan Kuhn on Facebook: \"When are we all gonna stop calling solar a scam and let a stand up company help you out with these b…\"\n\nWhen are we all gonna stop calling solar a scam and let a stand up company help you out with these bills. It costs you nothing to go solar and it lowers your costs day o…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "All About Hanover AAH",
+      "posted": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "c849d43d5831"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "context": "facebook.com",
+      "first_seen": "2026-12-06",
+      "group": "UNCENSORED SULLIVAN COUNTY NEW YORK NEWS and POLITICS",
+      "id": "https://www.facebook.com/groups/uncensoredscny/posts/40556040587344178",
+      "last_seen": "2026-12-06",
+      "posted": "2026-12-05",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
+      "queries": [
         "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")",
         "site:facebook.com/groups (\"price to compare\" OR \"rate to compare\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "hard_exclusion": true,
+        "host": true,
+        "keyword": true,
+        "lead": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
+        "version": "5f787456e9bb"
+      },
+      "snippet": "# BettyJane Stevens on Facebook: \"New York electricity prices remain among highest in nation, data show NEW YORK- New York households …\"\n\nNew York electricity prices remain among highest in nation, data show\n\nNEW YORK- New York households paid an average of 28.42 cents per kilowatt-hour for electric…",
+      "source": "Facebook",
+      "title": "BettyJane Stevens on Facebook: \"New York electricity prices remain among highest in nation, data show NEW YORK- New York households …\"",
+      "url": "https://www.facebook.com/groups/uncensoredscny/posts/40556040587344178"
+    },
+    {
+      "id": "https://www.facebook.com/groups/581049929487319/posts/2277558749836420",
+      "url": "https://www.facebook.com/groups/581049929487319/posts/2277558749836420",
+      "title": "Aston, Garnet Valley, Bethel, Concord Twp and Chichester, PA",
+      "snippet": "My electric bill: Aston, Garnet Valley, Bethel, Concord Twp and Chichester, PA. This group is for sharing information about Nagoya",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Aston,  Garnet Valley, Bethel, Concord Twp and Chichester, PA",
+      "posted": "2026-12-03",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")"
       ],
       "rules": {
         "accepted": false,
@@ -958,12 +1426,43 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "geography"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/543210645873112/posts/3289415517919264",
+      "url": "https://www.facebook.com/groups/543210645873112/posts/3289415517919264",
+      "title": "Anarey Datur on Facebook: \"For Sale! For sale‼️ Fresh! Dare to compare Chevrolet Captiva 2010 (7-8seater) Newly registered unti…\"",
+      "snippet": "# Anarey Datur on Facebook: \"For Sale! For sale‼️ Fresh! Dare to compare Chevrolet Captiva 2010 (7-8seater) Newly registered unti…\"\n\nFor Sale! For sale‼️\n\nFresh! Dare to compare \nChevrolet Captiva 2010 (7-8seater)\n\nNewly registered until 2027\nOriginal all Documents \nOpen deed of salewith 2 valid ids…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "TRUCKS FOR SALE - PHILIPPINES",
+      "posted": "2026-11-29",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups (\"price to compare\" OR \"rate to compare\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "c849d43d5831"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
       }
     },
     {
@@ -989,12 +1488,74 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1423680092095392/posts/1849528939510503",
+      "url": "https://www.facebook.com/groups/1423680092095392/posts/1849528939510503",
+      "title": "Alianna Gonzalez on Facebook: \"some people are going door to door saying they are raising the power bills to 20% next month does an…\"",
+      "snippet": "# Alianna Gonzalez on Facebook: \"some people are going door to door saying they are raising the power bills to 20% next month does an…\"\n\nsome people are going door to door saying they are raising the power bills to 20% next month does anyone know anything about this? be careful for scammers😡\n\n- Auth…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Las Vegas NM Local Connect",
+      "posted": "2026-12-05",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "c849d43d5831"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1696076677297204/posts/4552986104939566",
+      "url": "https://www.facebook.com/groups/1696076677297204/posts/4552986104939566",
+      "title": "**PALI, LET'S TALK ABOUT THE TRUTH ABOUT SOLAR!**",
+      "snippet": "The surge of massive data centers in Pennsylvania is adding huge demand our electric grid... it's driving your bills higher! PROTECT YOURSELF",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Palisades Kintnersville, Ottsville, Riegelsville & Surrounding Area Page",
+      "posted": "2026-12-03",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "c849d43d5831"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
       }
     },
     {
@@ -1020,7 +1581,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -1051,7 +1612,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -1082,7 +1643,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -1146,7 +1707,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -1177,7 +1738,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -1208,7 +1769,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -1270,7 +1831,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -1301,7 +1862,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -1363,7 +1924,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -1487,7 +2048,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -1549,7 +2110,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -1580,7 +2141,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -1611,7 +2172,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -1642,7 +2203,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -1673,7 +2234,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -1735,7 +2296,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -1859,7 +2420,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -1890,7 +2451,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -1952,7 +2513,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -2014,7 +2575,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -2045,7 +2606,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -2200,7 +2761,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -2231,7 +2792,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -2262,7 +2823,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -2293,7 +2854,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -2324,7 +2885,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -2386,7 +2947,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -2635,7 +3196,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -2728,7 +3289,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -2759,7 +3320,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -2883,7 +3444,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -2945,7 +3506,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -3100,45 +3661,13 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
       }
-    },
-    {
-      "context": "facebook.com",
-      "first_seen": "2026-12-05",
-      "group": "All About Hanover AAH",
-      "id": "https://www.facebook.com/groups/985153748542614/posts/3237350353322931",
-      "last_seen": "2026-12-05",
-      "posted": "2026-12-05",
-      "production": {
-        "accepted": false,
-        "reason": "geography",
-        "source": "rules"
-      },
-      "queries": [
-        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")",
-        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
-      ],
-      "rules": {
-        "accepted": false,
-        "hard_exclusion": true,
-        "host": true,
-        "keyword": true,
-        "lead": false,
-        "pennsylvania": false,
-        "reason": "geography",
-        "semantic_accepted": false,
-        "version": "2b1331592c82"
-      },
-      "snippet": "PPL Electric Utilities, the Allentown company that serves a large swath of Pennsylvania including parts of Bucks, Montgomery, and Chester Counties, will impose",
-      "source": "Facebook",
-      "title": "Easy fix call me and let's get ya switched to solar for ...",
-      "url": "https://www.facebook.com/groups/985153748542614/posts/3237350353322931"
     },
     {
       "id": "https://www.facebook.com/groups/whatshappeninginandaroundourmonvalleycommunities/posts/2366189867489712",
@@ -3163,7 +3692,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -3225,12 +3754,45 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "intent"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/985153748542614/posts/3237350353322931",
+      "url": "https://www.facebook.com/groups/985153748542614/posts/3237350353322931",
+      "title": "Bryan Kuhn on Facebook: \"Easy fix call me and let’s get ya switched to solar for nothing. 717.415.6599\"",
+      "snippet": "- Matthew Malone: Get a full, comprehensive energy audit, and energy modeling done of your home. See where your biggest weak points are within your home. Take energy conservation measures at the same time as fixing your home. Bam, your house is comfortable and energy efficient.\n- AL Len: Average Sun…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "All About Hanover AAH",
+      "posted": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")",
+        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")",
+        "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "c849d43d5831"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
       }
     },
     {
@@ -3256,7 +3818,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -3287,7 +3849,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -3349,7 +3911,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -3411,7 +3973,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -3442,7 +4004,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -3495,7 +4057,8 @@
       },
       "queries": [
         "site:facebook.com/groups (\"PECO rate\" OR \"PECO supplier\")",
-        "site:facebook.com/groups (\"Duquesne Light rate\" OR \"West Penn Power rate\")"
+        "site:facebook.com/groups (\"Duquesne Light rate\" OR \"West Penn Power rate\")",
+        "site:facebook.com/groups (\"price to compare\" OR \"rate to compare\") Pennsylvania"
       ],
       "rules": {
         "accepted": true,
@@ -3537,7 +4100,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -3568,7 +4131,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -3630,7 +4193,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -3661,7 +4224,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -3754,7 +4317,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -3785,7 +4348,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -4064,7 +4627,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -4281,7 +4844,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -4343,7 +4906,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -4374,7 +4937,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -4405,7 +4968,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -4436,7 +4999,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -4561,7 +5124,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -4654,7 +5217,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -4685,7 +5248,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -4716,7 +5279,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -4809,7 +5372,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -4840,7 +5403,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -4933,7 +5496,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -4964,7 +5527,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -4995,7 +5558,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -5119,7 +5682,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -5181,7 +5744,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -5243,7 +5806,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -5274,7 +5837,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -5336,7 +5899,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -5367,7 +5930,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -5460,7 +6023,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -5491,7 +6054,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -5522,7 +6085,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -5584,7 +6147,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -5739,7 +6302,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -5771,7 +6334,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -5803,7 +6366,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -5821,11 +6384,13 @@
       "group": "Chester County Local Businesses",
       "posted": "2026-11-30",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "queries": [
         "site:facebook.com/groups (\"high electric bill\" OR \"bill doubled\") (\"Duquesne Light\" OR \"West Penn Power\")",
         "site:facebook.com/groups (\"PECO rate\" OR \"PECO supplier\")",
-        "site:facebook.com/groups (\"Duquesne Light rate\" OR \"West Penn Power rate\")"
+        "site:facebook.com/groups (\"Duquesne Light rate\" OR \"West Penn Power rate\")",
+        "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")",
+        "site:facebook.com/groups (\"price to compare\" OR \"rate to compare\") Pennsylvania"
       ],
       "rules": {
         "accepted": false,
@@ -5836,7 +6401,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -5868,7 +6433,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -6004,15 +6569,16 @@
       "id": "https://www.facebook.com/groups/216230278935680/posts/2301935747031779",
       "url": "https://www.facebook.com/groups/216230278935680/posts/2301935747031779",
       "title": "Fayette County Free Resources on Facebook: \"If you have a shutoff notice from West Penn Power, Peoples or Columbia Gas but still have service, c…\"",
-      "snippet": "[Image: May be an image of text]\n\n- Author: Fayette County Free Resources\n- Group: Fayette County Family Council\n- Posted: 2026-11-30T10:00:59+00:00\n- Shared link: \n- Links: , , \n- Reactions: 1\n- Comment count: 0\n- Shares: 2\n- Privacy: Public group [...] # Fayette County Free Resources on Facebook: …",
+      "snippet": "# Fayette County Free Resources on Facebook: \"If you have a shutoff notice from West Penn Power, Peoples or Columbia Gas but still have service, c…\"\n\nIf you have a shutoff notice from West Penn Power, Peoples or Columbia Gas but still have service, contact your utility now. November 30 is the last d…",
       "source": "Facebook",
       "context": "facebook.com",
       "group": "Fayette County Family Council",
       "posted": "2026-11-30",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-06",
       "queries": [
-        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"UGI\" OR \"Peoples Natural Gas\")"
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"UGI\" OR \"Peoples Natural Gas\")",
+        "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")"
       ],
       "rules": {
         "accepted": false,
@@ -6023,7 +6589,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -6211,7 +6777,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -6472,13 +7038,13 @@
       "id": "https://www.facebook.com/groups/528042172315847/posts/1740408547745864",
       "url": "https://www.facebook.com/groups/528042172315847/posts/1740408547745864",
       "title": "Tom Hoffman on Facebook: \"Anyone wanna explain why gas is two bucks cheaper in Ohio. Seems like a substantial difference to me…\"",
-      "snippet": "closer to major refineries and pipelines. Ohio’s fuel-blend requirements are less expensive. Distribution costs are lower. fuelwide.com fuelwide.com 3. Regional Supply Factors Ohio typically benefits from cheaper Midwest supply chains. Pennsylvania can face higher costs due to supply constraints and…",
+      "snippet": "Title: Tom Hoffman on Facebook: \"Anyone wanna explain why gas is two bucks cheaper in Ohio. Seems like a substantial difference to me…\"\n# Tom Hoffman on Facebook: \"Anyone wanna explain why gas is two bucks cheaper in Ohio. Seems like a substantial difference to me…\". Anyone wanna explain why gas is …",
       "source": "Facebook",
       "context": "facebook.com",
       "group": "across Westmoreland",
       "posted": "2026-11-29",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-06",
       "queries": [
         "site:facebook.com/groups (\"price to compare\" OR \"rate to compare\") Pennsylvania"
       ],
@@ -6491,48 +7057,13 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
       }
-    },
-    {
-      "context": "facebook.com",
-      "first_seen": "2026-11-30",
-      "group": "Bella Vista/Hawthorne, Passyunk Sq, S 9th St Market",
-      "id": "https://www.facebook.com/groups/southeast.cc.philly/posts/3477174965795313",
-      "last_seen": "2026-12-05",
-      "posted": "2026-11-29",
-      "production": {
-        "accepted": false,
-        "reason": "geography",
-        "source": "rules"
-      },
-      "queries": [
-        "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")",
-        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"UGI\" OR \"Peoples Natural Gas\")",
-        "site:facebook.com/groups (\"PaGasSwitch\" OR \"PA Gas Switch\")",
-        "site:facebook.com/groups (\"PECO rate\" OR \"PECO supplier\")",
-        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
-      ],
-      "rules": {
-        "accepted": false,
-        "hard_exclusion": false,
-        "host": true,
-        "keyword": true,
-        "lead": true,
-        "pennsylvania": false,
-        "reason": "geography",
-        "semantic_accepted": false,
-        "version": "32b9b85f3bc0"
-      },
-      "snippet": "# Steve Ramm on Facebook: \"A FINAL REMINDER! Monday is last day to switch electric suppliers before 10% rate increase on Tuesda…\"\n\nA FINAL REMINDER! Monday is last day to switch electric suppliers before 10% rate increase on Tuesday. Your choice but I highly recommend going with AEP Energy for 24 (n…",
-      "source": "Facebook",
-      "title": "Steve Ramm on Facebook: \"A FINAL REMINDER! Monday is last day to switch electric suppliers before 10% rate increase on Tuesda…\"",
-      "url": "https://www.facebook.com/groups/southeast.cc.philly/posts/3477174965795313"
     },
     {
       "context": "facebook.com",
@@ -6818,6 +7349,41 @@
       "url": "https://www.facebook.com/groups/1114574565405437/posts/3256146854581520"
     },
     {
+      "id": "https://www.facebook.com/groups/southeast.cc.philly/posts/3477174965795313",
+      "url": "https://www.facebook.com/groups/southeast.cc.philly/posts/3477174965795313",
+      "title": "A FINAL REMINDER! Monday is last day to switch electric suppliers ...",
+      "snippet": "Philadelphians' January electric bills will see the largest increase in at least ten years, up 10%, or roughly $13.58 for the average",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Bella Vista/Hawthorne, Passyunk Sq, S 9th St Market",
+      "posted": "2026-11-29",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-06",
+      "queries": [
+        "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")",
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"UGI\" OR \"Peoples Natural Gas\")",
+        "site:facebook.com/groups (\"PaGasSwitch\" OR \"PA Gas Switch\")",
+        "site:facebook.com/groups (\"PECO rate\" OR \"PECO supplier\")",
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": true,
+        "hard_exclusion": false,
+        "version": "c849d43d5831"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
+    },
+    {
       "id": "https://www.facebook.com/groups/PaTriCountyRealEstateDeals/posts/3478002329167955",
       "url": "https://www.facebook.com/groups/PaTriCountyRealEstateDeals/posts/3478002329167955",
       "title": "🚨 WE'RE HIRING – JOIN OUR TEAM! 🚨 WeBuyinBucks. ...",
@@ -6840,7 +7406,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -6871,7 +7437,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -6964,7 +7530,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -7181,7 +7747,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -7585,7 +8151,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -7616,7 +8182,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -7833,7 +8399,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
@@ -8397,7 +8963,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "5f787456e9bb"
+        "version": "c849d43d5831"
       },
       "production": {
         "accepted": false,
