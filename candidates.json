@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T12:30:37Z",
-  "count": 687,
+  "updated": "2026-12-17T21:51:11Z",
+  "count": 720,
   "candidates": [
     {
       "id": "https://www.facebook.com/groups/accesswestmoreland/posts/30280223018335106",
@@ -25,7 +25,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -56,7 +56,38 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/415950062167625/posts/2682891185473490",
+      "url": "https://www.facebook.com/groups/415950062167625/posts/2682891185473490",
+      "title": "What's Happening in Bucks County - Facebook",
+      "snippet": "The Boathouse in beautiful Lambertville! Public GarageExperts of Eastern PA … 🔥 call or text 484-793-2298. GarageExperts of Eastern PA!",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "What's Happening in Bucks County",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -87,7 +118,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -96,14 +127,107 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/415950062167625/posts/2682891185473490",
-      "url": "https://www.facebook.com/groups/415950062167625/posts/2682891185473490",
-      "title": "What's Happening in Bucks County - Facebook",
-      "snippet": "The Boathouse in beautiful Lambertville! Public GarageExperts of Eastern PA … 🔥 call or text 484-793-2298. GarageExperts of Eastern PA!",
+      "id": "https://www.facebook.com/groups/696539332426504/posts/1748109207269506",
+      "url": "https://www.facebook.com/groups/696539332426504/posts/1748109207269506",
+      "title": "Westrich small numbers , anyone else has electricity ? - Facebook",
+      "snippet": "I have a camp in the Whig Hill area off 666. Just wondering who everyone has for electric and what the base amount per month is.",
       "source": "Facebook",
       "context": "facebook.com",
-      "group": "What's Happening in Bucks County",
+      "group": "Newlands West Community",
       "posted": "2026-12-16",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": true,
+        "hard_exclusion": false,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1089081845987376/posts/1689718395923715",
+      "url": "https://www.facebook.com/groups/1089081845987376/posts/1689718395923715",
+      "title": "Wael T Bitar on Facebook: \"From underground service to a finished panel — the whole job, done right. Corporate Power Electric h…\"",
+      "snippet": "# Wael T Bitar on Facebook: \"From underground service to a finished panel — the whole job, done right. Corporate Power Electric h…\"\n\nFrom underground service to a finished panel — the whole job, done right.\n\nCorporate Power Electric handles underground service, meters, and panel upgrades — installs,…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Parma heights talk of town",
+      "posted": "2026-12-11",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": false,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/653685717996336/posts/30113975188207332",
+      "url": "https://www.facebook.com/groups/653685717996336/posts/30113975188207332",
+      "title": "VTS Property & Business Solutions on Facebook: \"WESTMORELAND COUNTY BUSINESS OWNERS & INVESTORS: VTS Property and Business Solutions is actively exp…\"",
+      "snippet": "# VTS Property & Business Solutions on Facebook: \"WESTMORELAND COUNTY BUSINESS OWNERS & INVESTORS: VTS Property and Business Solutions is actively exp…\"\n\nWESTMORELAND COUNTY BUSINESS OWNERS & INVESTORS:\n\nVTS Property and Business Solutions is actively expanding across Westmoreland County in active t…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Westmoreland county business Advertising",
+      "posted": "2026-12-13",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/799069116807565/posts/29282112564743173",
+      "url": "https://www.facebook.com/groups/799069116807565/posts/29282112564743173",
+      "title": "This is a pretty simple offer, so I'll keep it simple. If you're a ...",
+      "snippet": "A free solar consultation is a no-cost review where an expert evaluates your home's suitability for solar, explains options, and creates a custom proposal",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Bucks County Small Business Connection",
+      "posted": "2026-12-14",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "queries": [
@@ -118,7 +242,38 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/ilovethewoodlands/posts/1709699180535863",
+      "url": "https://www.facebook.com/groups/ilovethewoodlands/posts/1709699180535863",
+      "title": "The Salvation Army of Montgomery County Texas on Facebook",
+      "snippet": "# The Salvation Army of Montgomery County Texas on Facebook\n- Author: The Salvation Army of Montgomery County Texas\n- Group: Talk of The Woodlands Township\n- Posted: 2026-12-12T14:23:09+00:00\n- Reactions: 0\n- Comment count: 0\n- Shares: 0\n- Privacy: Public group",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Talk of The Woodlands Township",
+      "posted": "2026-12-12",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -149,7 +304,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -158,18 +313,111 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/1471428613757670/posts/2234630740770783",
-      "url": "https://www.facebook.com/groups/1471428613757670/posts/2234630740770783",
-      "title": "Shevlin Concrete Construction, LLC. - Facebook",
-      "snippet": "Companies advertise concrete work for Westmoreland County and surrounding areas, with providers based in Irwin and Mount Pleasant offering",
+      "id": "https://www.facebook.com/groups/siouxcountyne",
+      "url": "https://www.facebook.com/groups/siouxcountyne",
+      "title": "Sioux County, NE - (PYB) Promote Your Business",
+      "snippet": "Title: Sioux County, NE - (PYB) Promote Your Business",
       "source": "Facebook",
       "context": "facebook.com",
-      "group": "NEW Across Westmoreland",
-      "posted": "2026-12-16",
+      "group": "Log into Facebook",
+      "posted": "",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "context": "facebook.com",
+      "first_seen": "2026-12-17",
+      "group": "NEW Across Westmoreland",
+      "id": "https://www.facebook.com/groups/1471428613757670/posts/2234630740770783",
+      "last_seen": "2026-12-17",
+      "posted": "2026-12-16",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
+      "queries": [
         "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "hard_exclusion": true,
+        "host": true,
+        "keyword": true,
+        "lead": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
+        "version": "cbb614142f0f"
+      },
+      "snippet": "Companies advertise concrete work for Westmoreland County and surrounding areas, with providers based in Irwin and Mount Pleasant offering",
+      "source": "Facebook",
+      "title": "Shevlin Concrete Construction, LLC. - Facebook",
+      "url": "https://www.facebook.com/groups/1471428613757670/posts/2234630740770783"
+    },
+    {
+      "context": "facebook.com",
+      "first_seen": "2026-12-17",
+      "group": "across Westmoreland",
+      "id": "https://www.facebook.com/groups/528042172315847/posts/1760006029119449",
+      "last_seen": "2026-12-17",
+      "posted": "2026-12-16",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "hard_exclusion": true,
+        "host": true,
+        "keyword": true,
+        "lead": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
+        "version": "cbb614142f0f"
+      },
+      "snippet": "concrete services Westmoreland PA? Companies advertise concrete work for Westmoreland County and surrounding areas, with providers based in",
+      "source": "Facebook",
+      "title": "Shevlin Concrete Construction, LLC. - Facebook",
+      "url": "https://www.facebook.com/groups/528042172315847/posts/1760006029119449"
+    },
+    {
+      "id": "https://www.facebook.com/groups/4148009725444417/posts/4721085161470201",
+      "url": "https://www.facebook.com/groups/4148009725444417/posts/4721085161470201",
+      "title": "Roman Esparza on Facebook: \"Esparza Electric Esparzaelectric.net CSLB 1100424 707-567-2168 Esparzaelectric@outlook.com Serving a…\"",
+      "snippet": "# Roman Esparza on Facebook: \"Esparza Electric Esparzaelectric.net CSLB 1100424 707-567-2168 Esparzaelectric@outlook.com Serving a…\"\n\nEsparza Electric \nEsparzaelectric.net\nCSLB 1100424\n707-567-2168\nEsparzaelectric@outlook.com\nServing all of Northern California!\n\n[Image: May be an image of light swit…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Formation & Schémas  Abdo Électricien Pro",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
       ],
       "rules": {
         "accepted": false,
@@ -179,8 +427,8 @@
         "keyword": true,
         "pennsylvania": false,
         "lead": false,
-        "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "hard_exclusion": false,
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -189,34 +437,34 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/528042172315847/posts/1760006029119449",
-      "url": "https://www.facebook.com/groups/528042172315847/posts/1760006029119449",
-      "title": "Shevlin Concrete Construction, LLC. - Facebook",
-      "snippet": "concrete services Westmoreland PA? Companies advertise concrete work for Westmoreland County and surrounding areas, with providers based in",
+      "id": "https://www.facebook.com/groups/1528644670709689/posts/4502388416668618",
+      "url": "https://www.facebook.com/groups/1528644670709689/posts/4502388416668618",
+      "title": "Roman Empire Plumbing, Heating & Cooling services in ... - Facebook",
+      "snippet": "\"Newly opened local Plumber/Oil Burner Mechanic, offering fully insured and Licensed Plumbing and Heating services to all HRM.",
       "source": "Facebook",
       "context": "facebook.com",
-      "group": "across Westmoreland",
-      "posted": "2026-12-16",
+      "group": "Yardley/Morrisville posts",
+      "posted": "2026-12-14",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "queries": [
-        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
       ],
       "rules": {
         "accepted": false,
         "semantic_accepted": false,
-        "reason": "geography",
+        "reason": "keyword",
         "host": true,
-        "keyword": true,
+        "keyword": false,
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
         "source": "rules",
-        "reason": "geography"
+        "reason": "keyword"
       }
     },
     {
@@ -242,7 +490,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -251,14 +499,14 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/1471428613757670/posts/2234254884141702",
-      "url": "https://www.facebook.com/groups/1471428613757670/posts/2234254884141702",
-      "title": "Peterson's contracting and handyman service 724-331-8423 for all ...",
-      "snippet": "Handyman providers in Westmoreland County advertise help from small repairs to full remodels, with some offering emergency same-day service. •.",
+      "id": "https://www.facebook.com/groups/EverythingCarrick/posts/28660416356966497",
+      "url": "https://www.facebook.com/groups/EverythingCarrick/posts/28660416356966497",
+      "title": "Power outage alert issued for Carrick, Allegheny County - Facebook",
+      "snippet": "Duquesne Light Company issued a power outage alert in Allegheny County. Affecting: 1057 customers. - Cause: Unknown. - Estimated service",
       "source": "Facebook",
       "context": "facebook.com",
-      "group": "NEW Across Westmoreland",
-      "posted": "2026-12-16",
+      "group": "Events & Info for Carrick and surrounding areas",
+      "posted": "2026-12-13",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "queries": [
@@ -267,19 +515,81 @@
       "rules": {
         "accepted": false,
         "semantic_accepted": false,
-        "reason": "geography",
+        "reason": "intent",
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
+        "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
         "source": "rules",
-        "reason": "geography"
+        "reason": "intent"
       }
+    },
+    {
+      "id": "https://www.facebook.com/groups/allegheny.county.pa.buy.sell/posts/3919109188237008",
+      "url": "https://www.facebook.com/groups/allegheny.county.pa.buy.sell/posts/3919109188237008",
+      "title": "Polar Bear Insulation  on Facebook: \"Attention Columbia Gas Customers, we can save you money on your energy bill this winter! FREE ESTIMA…\"",
+      "snippet": "# Polar Bear Insulation on Facebook: \"Attention Columbia Gas Customers, we can save you money on your energy bill this winter! FREE ESTIMA…\"\n\nAttention Columbia Gas Customers, we can save you money on your energy bill this winter! FREE ESTIMATES 412-301-5319 🔥❄️\n- Author: Polar Bear Insulation\n- Gro…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Pittsburgh, PA & Allegheny County, PA - Buy, Sell & Trade",
+      "posted": "2026-12-15",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "intent",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": false,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "intent"
+      }
+    },
+    {
+      "context": "facebook.com",
+      "first_seen": "2026-12-17",
+      "group": "NEW Across Westmoreland",
+      "id": "https://www.facebook.com/groups/1471428613757670/posts/2234254884141702",
+      "last_seen": "2026-12-17",
+      "posted": "2026-12-16",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "hard_exclusion": true,
+        "host": true,
+        "keyword": true,
+        "lead": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
+        "version": "cbb614142f0f"
+      },
+      "snippet": "Handyman providers in Westmoreland County advertise help from small repairs to full remodels, with some offering emergency same-day service. •.",
+      "source": "Facebook",
+      "title": "Peterson's contracting and handyman service 724-331-8423 for all ...",
+      "url": "https://www.facebook.com/groups/1471428613757670/posts/2234254884141702"
     },
     {
       "id": "https://www.facebook.com/groups/528042172315847/posts/1759627512490634",
@@ -304,7 +614,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -335,7 +645,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -344,35 +654,35 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/1594021078056348/posts/2386556522136129",
-      "url": "https://www.facebook.com/groups/1594021078056348/posts/2386556522136129",
-      "title": "Ok Neighbors… what power company are we using and ...",
-      "snippet": "Neighbors recommend Reliant, Champion Energy, and Base, with some suggesting powertochose.org for personalized plans. the best rates in Pennsylvania?",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "Magnolia Texas",
-      "posted": "2026-12-17",
       "first_seen": "2026-12-17",
+      "group": "Magnolia Texas",
+      "id": "https://www.facebook.com/groups/1594021078056348/posts/2386556522136129",
       "last_seen": "2026-12-17",
+      "posted": "2026-12-17",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": true,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": false,
-        "hard_exclusion": true,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "cbb614142f0f"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "Neighbors recommend Reliant, Champion Energy, and Base, with some suggesting powertochose.org for personalized plans. the best rates in Pennsylvania?",
+      "source": "Facebook",
+      "title": "Ok Neighbors… what power company are we using and ...",
+      "url": "https://www.facebook.com/groups/1594021078056348/posts/2386556522136129"
     },
     {
       "id": "https://www.facebook.com/groups/2003306413320655/posts/4664649347186335",
@@ -397,12 +707,43 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "intent"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1491422706416445",
+      "url": "https://www.facebook.com/groups/1491422706416445",
+      "title": "No Data Centers in Pecos, Brewster & Reeves County TX",
+      "snippet": "Title: No Data Centers in Pecos, Brewster & Reeves County TX",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Log into Facebook",
+      "posted": "",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
       }
     },
     {
@@ -428,12 +769,43 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1333355653437428/posts/29052696904409930",
+      "url": "https://www.facebook.com/groups/1333355653437428/posts/29052696904409930",
+      "title": "Need more power or extra outlets in your home? Give Kinner's ...",
+      "snippet": "Whether you need a service upgrade, additional outlets, or other electrical improvements, Kinner's Electric is ready to help. 412-720-0791",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "What's Happening In Mt Pleasant, PA",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
       }
     },
     {
@@ -459,7 +831,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -490,12 +862,43 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/metromorgantownwv/posts/2207099276578230",
+      "url": "https://www.facebook.com/groups/metromorgantownwv/posts/2207099276578230",
+      "title": "MORGANTOWN - Various interest groups have made their final ...",
+      "snippet": "MORGANTOWN - Various interest groups have made their final pitches to the Public Service Commission opposing NextEra Energy Transmission",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
       }
     },
     {
@@ -521,7 +924,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -552,7 +955,162 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/accesswestmoreland/posts/30268035376220537",
+      "url": "https://www.facebook.com/groups/accesswestmoreland/posts/30268035376220537",
+      "title": "Located in Blairsville Proudly serving Westmoreland county",
+      "snippet": "Edison Electric is expanding service into Westmoreland County, and Moskyok Electric says it services all of Westmoreland county from Herminie.",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Access Westmoreland",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "intent",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "intent"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/76568131286/posts/10165557542746287",
+      "url": "https://www.facebook.com/groups/76568131286/posts/10165557542746287",
+      "title": "Lighting the way! Give us a call! 267-255-6804! - Facebook",
+      "snippet": "Garofalo Electric LLC is in Montgomery County, Pennsylvania. 5d ... Proudly serving Montgomery, Chester, Bucks, Berks and Delaware",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "MainLine - Support your local small businesses",
+      "posted": "2026-12-12",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1102547826594309/posts/3504916606357407",
+      "url": "https://www.facebook.com/groups/1102547826594309/posts/3504916606357407",
+      "title": "Lighting the way! Give us a call! 267-255-6804! - Facebook",
+      "snippet": "Garofalo Electric LLC is in Montgomery County, Pennsylvania. 3d ... 267-825-5937 www.scottysjunkservices.com Serving Montgomery County and",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Phoenixville Area Small Business and Community Networking",
+      "posted": "2026-12-12",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1805965986426027/posts/2935891926766755",
+      "url": "https://www.facebook.com/groups/1805965986426027/posts/2935891926766755",
+      "title": "Lighting the way! Give us a call! 267-255-6804! - Facebook",
+      "snippet": "Lighting the way! Give us a call! 267-255-6804! ... Garofalo Electric LLC is in Montgomery County, Pennsylvania. 4d",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Collegeville Community",
+      "posted": "2026-12-12",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/237469676099240/posts/1041994835646716",
+      "url": "https://www.facebook.com/groups/237469676099240/posts/1041994835646716",
+      "title": "Licensed electrician with 40 years of experience in Montgomery ...",
+      "snippet": "If you need any electrical work done, please give me a call at 317-737-0791. I have 40 years of experience. I have plenty of references.",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Montgomery County Chatter The Hub",
+      "posted": "2026-12-15",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -583,12 +1141,136 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "intent"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/336996036410443/posts/29817414524608537",
+      "url": "https://www.facebook.com/groups/336996036410443/posts/29817414524608537",
+      "title": "Landlord Association of Westmoreland County - Facebook",
+      "snippet": "Another 200-amp electrical service upgrade completed in Greensburg, PA! Our team at CMG Pro Contractors LLC replaced the outdated meter",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "",
+      "posted": "2026-12-14",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/799069116807565/posts/29250952401192523",
+      "url": "https://www.facebook.com/groups/799069116807565/posts/29250952401192523",
+      "title": "Kelley Noftsger on Facebook: \"Beware....this page is filled with people who are not real and definitely not from Bucks County. Aft…\"",
+      "snippet": "# Kelley Noftsger on Facebook: \"Beware....this page is filled with people who are not real and definitely not from Bucks County. Aft…\"\n\nBeware....this page is filled with people who are not real and definitely not from Bucks County.  After requesting credit card processing recommendations, I have ha…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Bucks County Small Business Connection",
+      "posted": "2026-12-11",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/170941220106027/posts/2529256044274521",
+      "url": "https://www.facebook.com/groups/170941220106027/posts/2529256044274521",
+      "title": "JT Komis on Facebook: \"The EU should also blacklist James Marape. First he put us in the Greylist, now the EU has blacklist…\"",
+      "snippet": "# JT Komis on Facebook: \"The EU should also blacklist James Marape. First he put us in the Greylist, now the EU has blacklist…\"\n\nThe EU should also blacklist James Marape. First he put us in the Greylist, now the EU has blacklisted us. What next? If we slide further, what's the next color Marape wou…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "PNG NEWS & CURRENT AFFAIRS",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1938349096405430/posts/4513854338854880",
+      "url": "https://www.facebook.com/groups/1938349096405430/posts/4513854338854880",
+      "title": "How to prepare your home for unexpected winter power outages in ...",
+      "snippet": "Contact Burkert Electrical Services. 215-397-8567 burkertelectric.com Serving Bucks & Eastern Montgomery Counties Powering Your Home. Protecting",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "All Things Real Estate- Montgomery County & Bucks County PA",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
       }
     },
     {
@@ -614,7 +1296,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -645,7 +1327,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -654,35 +1336,98 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/184532755373202/posts/2541272689699185",
-      "url": "https://www.facebook.com/groups/184532755373202/posts/2541272689699185",
-      "title": "Happy Holidays WISHING YOU A SAFE & BRIGHT Christmas ...",
-      "snippet": "WILKINS ELECTRIC REGISTERED ELECTRICAL CONTRACTOR 412 ... Can anyone recommend a plumber that's licensed to do work in Allegheny County?",
+      "id": "https://www.facebook.com/groups/237469676099240/posts/1041930045653195",
+      "url": "https://www.facebook.com/groups/237469676099240/posts/1041930045653195",
+      "title": "Help with outstanding electricity bill in Montgomery County - Facebook",
+      "snippet": "Assistance needed for electric bill and car insurance. Kimberly Indelicato ▻ Neighbors Helping Neighbors. 2y · Public · Montgomery county pa",
       "source": "Facebook",
       "context": "facebook.com",
-      "group": "Murrysville and Monroeville Community Group",
-      "posted": "2026-12-16",
+      "group": "Montgomery County Chatter The Hub",
+      "posted": "2026-12-15",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
+      ],
+      "rules": {
+        "accepted": true,
+        "semantic_accepted": true,
+        "reason": "accepted",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": true,
+        "lead": true,
+        "hard_exclusion": false,
+        "version": "369ad4b3843f",
+        "freshness": "fresh"
+      },
+      "production": {
+        "accepted": true,
+        "source": "rules",
+        "reason": "accepted"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/2518253611731686/posts/4476093892614305",
+      "url": "https://www.facebook.com/groups/2518253611731686/posts/4476093892614305",
+      "title": "Hello Montgomery, my name is Marco. I'm married to my wonderful ...",
+      "snippet": "He invites viewers who need electrical work, new builds, whole-home standby generators, or solar work to call Lux Power, saying they would love",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "We love Montgomery Tx",
+      "posted": "2026-12-14",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "context": "facebook.com",
+      "first_seen": "2026-12-17",
+      "group": "Murrysville and Monroeville Community Group",
+      "id": "https://www.facebook.com/groups/184532755373202/posts/2541272689699185",
+      "last_seen": "2026-12-17",
+      "posted": "2026-12-16",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": true,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": false,
-        "hard_exclusion": true,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "cbb614142f0f"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "WILKINS ELECTRIC REGISTERED ELECTRICAL CONTRACTOR 412 ... Can anyone recommend a plumber that's licensed to do work in Allegheny County?",
+      "source": "Facebook",
+      "title": "Happy Holidays WISHING YOU A SAFE & BRIGHT Christmas ...",
+      "url": "https://www.facebook.com/groups/184532755373202/posts/2541272689699185"
     },
     {
       "id": "https://www.facebook.com/groups/779886579133941/posts/2759261637863082",
@@ -707,12 +1452,136 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "intent"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/799069116807565/posts/29294592883495141",
+      "url": "https://www.facebook.com/groups/799069116807565/posts/29294592883495141",
+      "title": "Grinding hard, staying focused, and making things happen ...",
+      "snippet": "Grinding hard, staying focused, and making things happen! Life comes with enough stress already, so let us take care of your electrical problems. No job",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Bucks County Small Business Connection",
+      "posted": "2026-12-15",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/2002654829908649/posts/3771517233022391",
+      "url": "https://www.facebook.com/groups/2002654829908649/posts/3771517233022391",
+      "title": "Give us a call or check out our website 412electric. com, we are a ...",
+      "snippet": "412electric.com, we are a young group of residential electricians based out of allegheny county,&nbsp;... info@klfelectrical.net (484)602-7811 …",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Pittsburgh contractors",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/528042172315847/posts/1753139423139443",
+      "url": "https://www.facebook.com/groups/528042172315847/posts/1753139423139443",
+      "title": "Give me a call, precision, renovation, and any services locally ...",
+      "snippet": "Several reliable electricians in Westmoreland are recommended by Facebook Group members, including Ber Mor (Bernie Mortise), B-Electric,",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "across Westmoreland",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/pasmallbusinessadvertising/posts/30138708655735435",
+      "url": "https://www.facebook.com/groups/pasmallbusinessadvertising/posts/30138708655735435",
+      "title": "Garage Door Repair in Philadelphia, Bucks, Montgomery & Chester ...",
+      "snippet": "Golden Eagle Locks and Doors serves Montgomery County, PA with garage door installation and replacement services. The company advertises",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Pennsylvania Small Business Advertising",
+      "posted": "2026-12-13",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
       }
     },
     {
@@ -738,7 +1607,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -769,7 +1638,38 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1548782199184371/posts/2237047500357834",
+      "url": "https://www.facebook.com/groups/1548782199184371/posts/2237047500357834",
+      "title": "Electrical service - Facebook",
+      "snippet": "Electrical Services LLC provides residential and commercial electrical. All electrical installation and maintenance serving Allegheny county",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Whats Happening in Baldwin County",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -800,7 +1700,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -831,7 +1731,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -862,7 +1762,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -893,7 +1793,38 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/799069116807565/posts/29272735002347596",
+      "url": "https://www.facebook.com/groups/799069116807565/posts/29272735002347596",
+      "title": "Bucks County Small Business Connection",
+      "snippet": "ELECTRICAL CONTRACTORS. ELECTRICALCONTRACTORS CONTRACTORS. With 15 years of experience, Fully Licensed & Insured Affordable, Detailed, & Reliable, Tel:215-432-",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "",
+      "posted": "2026-12-13",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -924,7 +1855,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -955,7 +1886,38 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1093826887354487",
+      "url": "https://www.facebook.com/groups/1093826887354487",
+      "title": "Beaver County Alerts and Reliable Information",
+      "snippet": "Title: Beaver County Alerts and Reliable Information",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Log into Facebook",
+      "posted": "",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -986,7 +1948,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -1017,12 +1979,43 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/180049028851931/posts/3206918546164949",
+      "url": "https://www.facebook.com/groups/180049028851931/posts/3206918546164949",
+      "title": "A Wilkins electric registered electrical contractor family owned and ...",
+      "snippet": "Westmoreland County Pennsylvania Business Group. Call Brain Walker at 704-718-8896 to set your appointment up today … number 704-718-8896 Brian",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "",
+      "posted": "2026-12-11",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": false,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
       }
     },
     {
@@ -1048,7 +2041,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -1059,8 +2052,8 @@
     {
       "id": "https://www.facebook.com/groups/1538853390503668/posts/1822221058833565",
       "url": "https://www.facebook.com/groups/1538853390503668/posts/1822221058833565",
-      "title": "**Allegheny County.** Springdale residents heard Tuesday how the ...",
-      "snippet": "Residents like Sharon Spirk express concerns about noise, high electricity costs, and water usage, saying \"all I can do is to fight back.\"",
+      "title": "**Allegheny County.** Springdale residents heard Tuesday ...",
+      "snippet": "Residents like Sharon Spirk express concerns about noise, high electricity costs, and water usage, saying \"all I can do is to fight back.\" Advocate Jim Cirlano",
       "source": "Facebook",
       "context": "facebook.com",
       "group": "Pennsylvanians Against Data Centers",
@@ -1079,12 +2072,43 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "intent"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/springdalenews/posts/1153305860902854",
+      "url": "https://www.facebook.com/groups/springdalenews/posts/1153305860902854",
+      "title": "$30 a month credit. What a joke - Facebook",
+      "snippet": "What everyone I hope realizes is that the application that the developer submitted to Allegheny County is not the same application that",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Springdale PA News",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
       }
     },
     {
@@ -1110,7 +2134,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -1172,7 +2196,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -1265,7 +2289,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -1296,7 +2320,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -1358,7 +2382,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -1389,7 +2413,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -1451,7 +2475,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -1513,7 +2537,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -1700,7 +2724,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -1762,44 +2786,13 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
       }
-    },
-    {
-      "context": "facebook.com",
-      "first_seen": "2026-12-16",
-      "group": "Gettysburg neighborhood and surrounding areas",
-      "id": "https://www.facebook.com/groups/846674147233586/posts/1654589489775377",
-      "last_seen": "2026-12-16",
-      "posted": "2026-12-10",
-      "production": {
-        "accepted": false,
-        "reason": "geography",
-        "source": "rules"
-      },
-      "queries": [
-        "site:facebook.com/groups (\"Penelec rate\" OR \"Met-Ed rate\")"
-      ],
-      "rules": {
-        "accepted": false,
-        "hard_exclusion": true,
-        "host": true,
-        "keyword": true,
-        "lead": false,
-        "pennsylvania": false,
-        "reason": "geography",
-        "semantic_accepted": false,
-        "version": "bf600d137c25"
-      },
-      "snippet": "Met-Ed (16% increase)- $116 per month Penelec (35% increase)- $135 per month WestPenn (45% increase)- $145 per month Now do the math if your",
-      "source": "Facebook",
-      "title": "This is just the beginning. Do you really think it's gonna slow down ...",
-      "url": "https://www.facebook.com/groups/846674147233586/posts/1654589489775377"
     },
     {
       "id": "https://www.facebook.com/groups/489772786704436/posts/1492292229785815",
@@ -1824,7 +2817,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -1948,7 +2941,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -1979,7 +2972,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2010,7 +3003,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2072,7 +3065,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2103,7 +3096,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2165,7 +3158,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2229,7 +3222,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2322,7 +3315,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2353,7 +3346,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2384,7 +3377,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2446,7 +3439,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2477,7 +3470,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2508,7 +3501,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2539,7 +3532,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2570,7 +3563,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2601,7 +3594,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2632,7 +3625,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2663,7 +3656,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2694,7 +3687,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2725,7 +3718,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2756,7 +3749,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2787,7 +3780,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2818,7 +3811,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2849,7 +3842,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -2943,7 +3936,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -3005,7 +3998,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -3036,7 +4029,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -3098,7 +4091,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -3129,7 +4122,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -3160,7 +4153,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -3191,7 +4184,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -3222,7 +4215,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -3315,7 +4308,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -3346,7 +4339,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -3377,7 +4370,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -3439,7 +4432,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -3470,7 +4463,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -3532,7 +4525,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -3563,7 +4556,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -3719,7 +4712,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -3812,7 +4805,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -3843,7 +4836,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -3874,7 +4867,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -3967,7 +4960,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -4069,6 +5062,38 @@
       "url": "https://www.facebook.com/groups/464693911062585/posts/2293459608185997"
     },
     {
+      "id": "https://www.facebook.com/groups/846674147233586/posts/1654589489775377",
+      "url": "https://www.facebook.com/groups/846674147233586/posts/1654589489775377",
+      "title": "Bryan Kuhn on Facebook: \"This is just the beginning. Do you really think it’s gonna slow down or stop. When did you ever know…\"",
+      "snippet": "# Bryan Kuhn on Facebook: \"This is just the beginning. Do you really think it’s gonna slow down or stop. When did you ever know…\"\n\nThis is just the beginning. Do you really think it’s gonna slow down or stop. When did you ever know your utility bill to become cheaper. \n\nThe good news is that homeown…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Gettysburg neighborhood and surrounding areas",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"Penelec rate\" OR \"Met-Ed rate\")",
+        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
+    },
+    {
       "id": "https://www.facebook.com/groups/896780187921685/posts/2263029731296717",
       "url": "https://www.facebook.com/groups/896780187921685/posts/2263029731296717",
       "title": "Bryan Kuhn on Facebook: \"Comments keep rolling in. How can they do this to us??? I’m paying 500 a month just to keep the ligh…\"",
@@ -4091,7 +5116,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -4153,7 +5178,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -4215,7 +5240,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -4246,7 +5271,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -4277,7 +5302,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -4370,7 +5395,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -4401,7 +5426,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -4432,7 +5457,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -4494,7 +5519,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -4556,7 +5581,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -4587,7 +5612,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -4618,7 +5643,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -4649,7 +5674,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -4680,7 +5705,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -4773,7 +5798,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -4804,7 +5829,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -4835,7 +5860,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -4929,7 +5954,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -4960,7 +5985,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -5053,7 +6078,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -5084,7 +6109,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -5115,7 +6140,40 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/lowerpaxtoncommunity/posts/28647229934950089",
+      "url": "https://www.facebook.com/groups/lowerpaxtoncommunity/posts/28647229934950089",
+      "title": "Stephanie Holladay on Facebook: \"Holiday Vendor Spotlight One of the goals of my Holiday Vendor Series is to share local businesses I…\"",
+      "snippet": "# Stephanie Holladay on Facebook: \"Holiday Vendor Spotlight One of the goals of my Holiday Vendor Series is to share local businesses I…\"\n\nHoliday Vendor Spotlight \n\nOne of the goals of my Holiday Vendor Series is to share local businesses I know, trust, and feel confident recommending, and today I'…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Lower Paxton Township Community",
+      "posted": "2026-12-14",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"new house\" OR \"new apartment\") Pennsylvania electric supplier",
+        "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")",
+        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -5146,44 +6204,13 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
       }
-    },
-    {
-      "context": "facebook.com",
-      "first_seen": "2026-12-15",
-      "group": "Lower Paxton Township Community",
-      "id": "https://www.facebook.com/groups/lowerpaxtoncommunity/posts/28647229934950089",
-      "last_seen": "2026-12-15",
-      "posted": "2026-12-14",
-      "production": {
-        "accepted": false,
-        "reason": "geography",
-        "source": "rules"
-      },
-      "queries": [
-        "site:facebook.com/groups (\"new house\" OR \"new apartment\") Pennsylvania electric supplier"
-      ],
-      "rules": {
-        "accepted": false,
-        "hard_exclusion": false,
-        "host": true,
-        "keyword": true,
-        "lead": false,
-        "pennsylvania": false,
-        "reason": "geography",
-        "semantic_accepted": false,
-        "version": "23657a3d23a7"
-      },
-      "snippet": "offers a wide range of residential electrical services. Commercial & Residential Wiring … 📍302 N 3RD ST Youngwood PA ☎️ (724)262-5876",
-      "source": "Facebook",
-      "title": "Rickabaugh's Electric Offers $100 Off Whole Home Inspections",
-      "url": "https://www.facebook.com/groups/lowerpaxtoncommunity/posts/28647229934950089"
     },
     {
       "context": "facebook.com",
@@ -5270,7 +6297,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -5301,7 +6328,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -5332,7 +6359,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -5363,7 +6390,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -5581,7 +6608,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -5612,7 +6639,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -5643,7 +6670,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -5674,7 +6701,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -5705,7 +6732,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -5736,7 +6763,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -5860,7 +6887,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -5891,7 +6918,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -5984,7 +7011,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -6077,7 +7104,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -6263,7 +7290,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -6295,7 +7322,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -6450,7 +7477,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -6605,7 +7632,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -6636,7 +7663,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -6698,7 +7725,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -6884,7 +7911,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -6915,7 +7942,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -6946,7 +7973,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -6977,7 +8004,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -7008,7 +8035,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -7039,7 +8066,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -7070,7 +8097,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -7194,7 +8221,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -7225,7 +8252,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -7380,7 +8407,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -7411,7 +8438,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -7474,7 +8501,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -7598,7 +8625,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -7629,7 +8656,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -7691,7 +8718,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -7816,7 +8843,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -7878,7 +8905,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -7971,7 +8998,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -8002,7 +9029,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -8127,7 +9154,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -8189,7 +9216,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -8282,7 +9309,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -8437,7 +9464,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -8501,7 +9528,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -8532,7 +9559,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -8625,7 +9652,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -9078,7 +10105,7 @@
       "group": "Wilkes-Barre PA",
       "posted": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "queries": [
         "site:facebook.com/groups (\"electric supplier\") (\"Bucks County\" OR \"Montgomery County\")",
         "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")",
@@ -9093,75 +10120,13 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
       }
-    },
-    {
-      "id": "https://www.facebook.com/groups/641380569403609/posts/3615391285335841",
-      "url": "https://www.facebook.com/groups/641380569403609/posts/3615391285335841",
-      "title": "Need more power or extra outlets in your home? Give Kinner's ...",
-      "snippet": "Electric a call! 412-720-0791 www.KinnersElectric.com. Shipley Energy and Energy Harbor as options. Westmoreland County, PA",
-      "source": "Facebook",
-      "context": "facebook.com",
-      "group": "Support Your Local Businesses Greensburg And Latrobe PA",
-      "posted": "2026-12-10",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "queries": [
-        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
-      ],
-      "rules": {
-        "accepted": false,
-        "semantic_accepted": false,
-        "reason": "intent",
-        "host": true,
-        "keyword": true,
-        "pennsylvania": true,
-        "lead": false,
-        "hard_exclusion": true,
-        "version": "cbb614142f0f"
-      },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "intent"
-      }
-    },
-    {
-      "context": "facebook.com",
-      "first_seen": "2026-12-11",
-      "group": "SHOP Downtown Greensburg",
-      "id": "https://www.facebook.com/groups/shopdowntowngreensburg/posts/40546201378357584",
-      "last_seen": "2026-12-11",
-      "posted": "2026-12-10",
-      "production": {
-        "accepted": false,
-        "reason": "geography",
-        "source": "rules"
-      },
-      "queries": [
-        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
-      ],
-      "rules": {
-        "accepted": false,
-        "hard_exclusion": true,
-        "host": true,
-        "keyword": true,
-        "lead": false,
-        "pennsylvania": false,
-        "reason": "geography",
-        "semantic_accepted": false,
-        "version": "6197c3ecd123"
-      },
-      "snippet": "Whether you need a service upgrade, additional outlets, or other electrical improvements, Kinner's Electric is ready to help. 412-720-0791",
-      "source": "Facebook",
-      "title": "Need more power or extra outlets in your home? Give Kinner's ...",
-      "url": "https://www.facebook.com/groups/shopdowntowngreensburg/posts/40546201378357584"
     },
     {
       "context": "facebook.com",
@@ -9248,7 +10213,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -9286,6 +10251,69 @@
       "source": "Facebook",
       "title": "Landlord Association of Westmoreland County",
       "url": "https://www.facebook.com/groups/336996036410443/posts/29665700196446638"
+    },
+    {
+      "id": "https://www.facebook.com/groups/641380569403609/posts/3615391285335841",
+      "url": "https://www.facebook.com/groups/641380569403609/posts/3615391285335841",
+      "title": "Kinner's Electric on Facebook: \"Need more power or extra outlets in your home? Give Kinner's Electric a call! 📞 412-720-0791 🌐 www.K…\"",
+      "snippet": "# Kinner's Electric on Facebook: \"Need more power or extra outlets in your home? Give Kinner's Electric a call! 📞 412-720-0791 🌐 www.K…\"\n\nNeed more power or extra outlets in your home?\nGive Kinner's Electric a call!\n\n📞 412-720-0791\n🌐 www.KinnersElectric.com\nHIC# PA075998\n- Author: Kinner's Electric\n…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Support Your Local Businesses Greensburg And Latrobe PA",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+      ],
+      "rules": {
+        "accepted": true,
+        "semantic_accepted": true,
+        "reason": "accepted",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": true,
+        "lead": true,
+        "hard_exclusion": false,
+        "version": "369ad4b3843f",
+        "freshness": "fresh"
+      },
+      "production": {
+        "accepted": true,
+        "source": "rules",
+        "reason": "accepted"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/shopdowntowngreensburg/posts/40546201378357584",
+      "url": "https://www.facebook.com/groups/shopdowntowngreensburg/posts/40546201378357584",
+      "title": "Kinner's Electric on Facebook: \"Need more power or extra outlets in your home? Give Kinner's Electric a call! 📞 412-720-0791 🌐 www.K…\"",
+      "snippet": "# Kinner's Electric on Facebook: \"Need more power or extra outlets in your home? Give Kinner's Electric a call! 📞 412-720-0791 🌐 www.K…\"\n\nNeed more power or extra outlets in your home?\nGive Kinner's Electric a call!\n\n📞 412-720-0791\n🌐 www.KinnersElectric.com\nHIC# PA075998\n- Author: Kinner's Electric\n…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "SHOP Downtown Greensburg",
+      "posted": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-17",
+      "queries": [
+        "site:facebook.com/groups (\"electric supplier\") (\"Allegheny County\" OR \"Westmoreland County\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": true,
+        "hard_exclusion": false,
+        "version": "369ad4b3843f"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
     },
     {
       "context": "facebook.com",
@@ -9341,7 +10369,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -9682,7 +10710,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -9930,7 +10958,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -9992,7 +11020,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -10552,7 +11580,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
@@ -10614,7 +11642,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "cbb614142f0f"
+        "version": "369ad4b3843f"
       },
       "production": {
         "accepted": false,
