@@ -1,67 +1,191 @@
 {
-  "updated": "2026-12-20T11:43:53Z",
-  "count": 735,
+  "updated": "2026-12-20T21:11:01Z",
+  "count": 775,
   "candidates": [
     {
-      "id": "https://www.facebook.com/groups/plattsburghstreetteam/posts/2233630033951352",
-      "url": "https://www.facebook.com/groups/plattsburghstreetteam/posts/2233630033951352",
-      "title": "Who works on natural gas furnaces that does after hour calls?",
-      "snippet": "I am looking for a gas furnace person to tune up my furnace. The company I used for years has been sold and my go to fellow has retired.",
+      "id": "https://www.facebook.com/groups/799728480059533/posts/30222036980735293",
+      "url": "https://www.facebook.com/groups/799728480059533/posts/30222036980735293",
+      "title": "available now for porch pick up at 417 Walnut Street apartment ...",
+      "snippet": "Perfect for someone who is just moving to Philadelphia! • Fully furnished • Internet included at +$40/mo • Great location, close to the MFL",
       "source": "Facebook",
       "context": "facebook.com",
-      "group": "Plattsburgh Street Team",
+      "group": "Cass County TX Swap 'N Shop",
       "posted": "2026-12-19",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "queries": [
-        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"UGI\" OR \"Peoples Natural Gas\")"
+        "site:facebook.com/groups (\"moving to\" OR \"just moved\") (\"Philadelphia\" OR \"Pittsburgh\") electricity"
       ],
       "rules": {
         "accepted": false,
         "semantic_accepted": false,
-        "reason": "geography",
+        "reason": "keyword",
         "host": true,
-        "keyword": true,
+        "keyword": false,
         "pennsylvania": false,
-        "lead": true,
-        "hard_exclusion": false,
-        "version": "993d5254e647"
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
         "source": "rules",
-        "reason": "geography"
+        "reason": "keyword"
       }
     },
     {
-      "id": "https://www.facebook.com/groups/electriciansforum/posts/1140838782285159",
-      "url": "https://www.facebook.com/groups/electriciansforum/posts/1140838782285159",
-      "title": "What is LNG and its benefits for clean energy? - Facebook",
-      "snippet": "Liquefied natural gas (LNG) is widely recognized as a cleaner fuel compared to conventional fossil fuels because of its lower carbon emissions.",
+      "id": "https://www.facebook.com/groups/631253473643229/posts/28936700092671855",
+      "url": "https://www.facebook.com/groups/631253473643229/posts/28936700092671855",
+      "title": "Why is the gas at Suspenders almost 10 cents more than petro?",
+      "snippet": "It currently is $84.98/barrel and we have national average of $2.93/gal. $4.18/gal. Today it is $4.20 per gal. Early Sept at $6.39. Now mostly",
       "source": "Facebook",
       "context": "facebook.com",
-      "group": "Electricians Forum",
-      "posted": "2026-12-20",
+      "group": "Fort St. James Community Page",
+      "posted": "2026-12-19",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"Columbia Gas\" OR \"PGW\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "context": "facebook.com",
+      "first_seen": "2026-12-20",
+      "group": "Plattsburgh Street Team",
+      "id": "https://www.facebook.com/groups/plattsburghstreetteam/posts/2233630033951352",
+      "last_seen": "2026-12-20",
+      "posted": "2026-12-19",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"UGI\" OR \"Peoples Natural Gas\")"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": false,
         "host": true,
         "keyword": true,
+        "lead": true,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
+        "version": "993d5254e647"
+      },
+      "snippet": "I am looking for a gas furnace person to tune up my furnace. The company I used for years has been sold and my go to fellow has retired.",
+      "source": "Facebook",
+      "title": "Who works on natural gas furnaces that does after hour calls?",
+      "url": "https://www.facebook.com/groups/plattsburghstreetteam/posts/2233630033951352"
+    },
+    {
+      "id": "https://www.facebook.com/groups/lorissouthcarolina/posts/3032980130433708",
+      "url": "https://www.facebook.com/groups/lorissouthcarolina/posts/3032980130433708",
+      "title": "Whats Happening In Loris SC - Facebook",
+      "snippet": "My wife and I just moved here from Pittsburgh in August. May be an image of ocean. Patrick Richards and 177 others. 178 reactions ·. 167",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Whats Happening In Loris SC - Original",
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"moving to\" OR \"just moved\") (\"Philadelphia\" OR \"Pittsburgh\") electricity"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
         "source": "rules",
-        "reason": "geography"
+        "reason": "keyword"
+      }
+    },
+    {
+      "context": "facebook.com",
+      "first_seen": "2026-12-20",
+      "group": "Electricians Forum",
+      "id": "https://www.facebook.com/groups/electriciansforum/posts/1140838782285159",
+      "last_seen": "2026-12-20",
+      "posted": "2026-12-20",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"UGI\" OR \"Peoples Natural Gas\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "hard_exclusion": true,
+        "host": true,
+        "keyword": true,
+        "lead": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
+        "version": "993d5254e647"
+      },
+      "snippet": "Liquefied natural gas (LNG) is widely recognized as a cleaner fuel compared to conventional fossil fuels because of its lower carbon emissions.",
+      "source": "Facebook",
+      "title": "What is LNG and its benefits for clean energy? - Facebook",
+      "url": "https://www.facebook.com/groups/electriciansforum/posts/1140838782285159"
+    },
+    {
+      "id": "https://www.facebook.com/groups/718325185183397/posts/3011827699166456",
+      "url": "https://www.facebook.com/groups/718325185183397/posts/3011827699166456",
+      "title": "What are some LP gas providers in the 18301 area besides Berwick?",
+      "snippet": "People in Pennsylvania compare propane prices … reported prices ranging from about $2.51 to over $5.00 per gallon. Columbia-Montour Visitors",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "East Stroudsburg, Stroudsburg, Tannersville area residents in the Poconos",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"Columbia Gas\" OR \"PGW\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "intent",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "intent"
       }
     },
     {
@@ -87,7 +211,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -118,7 +242,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -149,12 +273,43 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/337973254299045/posts/1652837986145892",
+      "url": "https://www.facebook.com/groups/337973254299045/posts/1652837986145892",
+      "title": "The only thing going up on moving day should be your furniture ...",
+      "snippet": "No hourly charges ✔️ No surprise fees. Take photos of the gas, electricity, and water meters. Give us a call at (862) 379-9113 or send us an",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Columbia SC Local & Small Business Promotions",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"Columbia Gas\" OR \"PGW\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
       }
     },
     {
@@ -180,12 +335,167 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/641380569403609/posts/3623422221199414",
+      "url": "https://www.facebook.com/groups/641380569403609/posts/3623422221199414",
+      "title": "THIS SATURDAY 12/19/26! What a stacked line up! ***3rd Annual ...",
+      "snippet": "... Bill Ferreri Acoustic 8pm Stonersville SC Hunkajunk 8pm Hollywood ... Mar 28 • 8PM | The Electric Farm – Taking Soft Pop Into a Folky Space Rock",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Support Your Local Businesses Greensburg And Latrobe PA",
+      "posted": "2026-12-16",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups/641380569403609 (\"electric bill\" OR \"gas bill\" OR \"supplier\" OR \"rate\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "intent",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "intent"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/3220519168173285/posts/5719615418263635",
+      "url": "https://www.facebook.com/groups/3220519168173285/posts/5719615418263635",
+      "title": "THE PUPPY FLOW EXPERIENCE Get ready for 75 minutes of pure ...",
+      "snippet": "Public Columbia, Pennsylvania renamed. Looking for electric bill assistance for my mom who lives in Columbia. her electric bill is over $400",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Columbia, PA Local Community",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"Columbia Gas\" OR \"PGW\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/131538900232290/posts/30052201397739312",
+      "url": "https://www.facebook.com/groups/131538900232290/posts/30052201397739312",
+      "title": "Some of you might not have read this history of Hundrdd. - Facebook",
+      "snippet": "We now have Columbia Gas of WV and Carnegie Gas Station. Hundred has a population of about 475. The town was incorporated in 1894. The first",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Hundred-Littleton Alumni Association",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"Columbia Gas\" OR \"PGW\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/614738271980416/posts/29407752415585618",
+      "url": "https://www.facebook.com/groups/614738271980416/posts/29407752415585618",
+      "title": "Single Reading Transportation Company Trailer on Flatcar, 65 years ...",
+      "snippet": "Pennsylvania freight station along former Reading & Columbia Branch in 1990 under Conrail operation. Columbia side platform at Reading, Pa.",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "The Reading Company Fan Group",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"Columbia Gas\" OR \"PGW\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/665110736878629/posts/29880100178286297",
+      "url": "https://www.facebook.com/groups/665110736878629/posts/29880100178286297",
+      "title": "Shared Studio space for rent ( NORTH PHILADELPHIA ) - Facebook",
+      "snippet": "Monthly Rent: $610 + electric Each studio is separately metered, so electricity is your only utility expense. Security deposit required at move",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Philly Garage Sale",
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"moving to\" OR \"just moved\") (\"Philadelphia\" OR \"Pittsburgh\") electricity"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "intent",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "intent"
       }
     },
     {
@@ -211,7 +521,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -220,35 +530,66 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/1243807159301590/posts/3073019823046972",
-      "url": "https://www.facebook.com/groups/1243807159301590/posts/3073019823046972",
-      "title": "Repair for Bikes, E-Bikes, Scooters, & Small Motors — Pottstown Area",
-      "snippet": "Red Star Bicycles Repair and services for all eBikes and regular bicycles. •. Yes, the shop does repair electric scooters too. •.",
+      "id": "https://www.facebook.com/groups/1520071624868086/posts/3464748797067016",
+      "url": "https://www.facebook.com/groups/1520071624868086/posts/3464748797067016",
+      "title": "Roommate wanted urgently in Pittsburgh",
+      "snippet": "Looking for a female roommate to share our 3 bedroom and 3 bathroom apartment. The room comes with its private bathroom and is available for immediate move in.",
       "source": "Facebook",
       "context": "facebook.com",
-      "group": "Pottstown Chit, Chat, & Shit",
-      "posted": "2026-12-16",
+      "group": "PITTSBURGH - Housing, Apartments, Rooms, Sublets",
+      "posted": "2026-12-20",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"moving to\" OR \"just moved\") (\"Philadelphia\" OR \"Pittsburgh\") electricity"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "context": "facebook.com",
+      "first_seen": "2026-12-20",
+      "group": "Pottstown Chit, Chat, & Shit",
+      "id": "https://www.facebook.com/groups/1243807159301590/posts/3073019823046972",
+      "last_seen": "2026-12-20",
+      "posted": "2026-12-16",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups/1243807159301590 (\"electric bill\" OR \"gas bill\" OR \"supplier\" OR \"rate\")"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": true,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": false,
-        "hard_exclusion": true,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "993d5254e647"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "Red Star Bicycles Repair and services for all eBikes and regular bicycles. •. Yes, the shop does repair electric scooters too. •.",
+      "source": "Facebook",
+      "title": "Repair for Bikes, E-Bikes, Scooters, & Small Motors — Pottstown Area",
+      "url": "https://www.facebook.com/groups/1243807159301590/posts/3073019823046972"
     },
     {
       "id": "https://www.facebook.com/groups/1852817271678394/posts/4176164462676985",
@@ -273,7 +614,69 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/831451788513167/posts/1480835436908129",
+      "url": "https://www.facebook.com/groups/831451788513167/posts/1480835436908129",
+      "title": "Pretty cool. - Facebook",
+      "snippet": "Columbia ? 0/Fallon Lou ? ? originfield Evansville Meads ... 21HRS COFFEE FROM EACH $1,777 GAS (PA) $4.44/gal $1,180 LÖNELEST",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "wawa",
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"Columbia Gas\" OR \"PGW\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/2204508660/posts/10164229088748661",
+      "url": "https://www.facebook.com/groups/2204508660/posts/10164229088748661",
+      "title": "Pretty cool. - Facebook",
+      "snippet": "USA costs $2,454. $46 GAS (FL). $4.11/gal. GAS (PA) $4.44/gal. In Pennsylvania, Wawa is the winner.",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Wawa -- No One Truly Understands",
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"Columbia Gas\" OR \"PGW\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -304,7 +707,162 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1957732211185360/posts/4372552133036677",
+      "url": "https://www.facebook.com/groups/1957732211185360/posts/4372552133036677",
+      "title": "Pittsburgh, Pennsylvania- Housing, Apartments, Rooms, Sublets ...",
+      "snippet": "CM PRO CONTRACTORS LLC ELECTRICAL SERVICES RESIDENTIAL I COMMERCIAL INDUSTRIAL INSPECTIONS& PERMITS 412-286-8212 cmgprocontractors.com",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"moving to\" OR \"just moved\") (\"Philadelphia\" OR \"Pittsburgh\") electricity"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/2002654829908649/posts/3853602834813830",
+      "url": "https://www.facebook.com/groups/2002654829908649/posts/3853602834813830",
+      "title": "Pittsburgh contractor available for a month - Facebook",
+      "snippet": "I'm a finish carpenter. I can do minor electrical and plumbing. Framing, drywall hang & finish, painting, install cabinets, flooring, bathrooms,",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Pittsburgh contractors",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"moving to\" OR \"just moved\") (\"Philadelphia\" OR \"Pittsburgh\") electricity"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/2350406885413177/posts/2676644406122755",
+      "url": "https://www.facebook.com/groups/2350406885413177/posts/2676644406122755",
+      "title": "Pennsylvania Data Center Resistance - Facebook",
+      "snippet": "Dozens of US data center proposals include plans to power the facilities off the grid, using engines known to release the powerful greenhouse",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Pennsylvania Data Center Resistance",
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"Columbia Gas\" OR \"PGW\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/579870319038543/posts/3061608314198052",
+      "url": "https://www.facebook.com/groups/579870319038543/posts/3061608314198052",
+      "title": "PARKING SPACE FOR RENT – OLD CITY, PHILADELPHIA Private ...",
+      "snippet": "Rent includes water and 1 parking spot, tenant pays electric, cable/internet, building move in fee($300 one time fee) Rent is $1,850/month",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Philadelphia Business Owners",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"moving to\" OR \"just moved\") (\"Philadelphia\" OR \"Pittsburgh\") electricity"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "intent",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "intent"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1243807159301590/posts/3071678579847763",
+      "url": "https://www.facebook.com/groups/1243807159301590/posts/3071678579847763",
+      "title": "Other posts - Facebook",
+      "snippet": "445-332-0975 Reliable Quality Competitive Service Work Pricing Free Estimates Call Today and Let's Get Your Project Started!",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Pottstown Chit, Chat, & Shit",
+      "posted": "2026-12-15",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups/1243807159301590 (\"electric bill\" OR \"gas bill\" OR \"supplier\" OR \"rate\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -335,38 +893,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
-      },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "keyword"
-      }
-    },
-    {
-      "id": "https://www.facebook.com/groups/1243807159301590/posts/3071678579847763",
-      "url": "https://www.facebook.com/groups/1243807159301590/posts/3071678579847763",
-      "title": "Other posts - Facebook",
-      "snippet": "445-332-0975 Reliable Quality Competitive Service Work Pricing Free Estimates Call Today and Let's Get Your Project Started!",
-      "source": "Facebook",
-      "context": "facebook.com",
-      "group": "Pottstown Chit, Chat, & Shit",
-      "posted": "2026-12-15",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "queries": [
-        "site:facebook.com/groups/1243807159301590 (\"electric bill\" OR \"gas bill\" OR \"supplier\" OR \"rate\")"
-      ],
-      "rules": {
-        "accepted": false,
-        "semantic_accepted": false,
-        "reason": "keyword",
-        "host": true,
-        "keyword": false,
-        "pennsylvania": false,
-        "lead": false,
-        "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -397,7 +924,193 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1043519909131749/posts/3892449984238713",
+      "url": "https://www.facebook.com/groups/1043519909131749/posts/3892449984238713",
+      "title": "OLD CITY, PHILADELPHIA** Private parking space available in a ...",
+      "snippet": "Moving out of Philadelphia and looking for a lease takeover for a 1bd/1bath on a beautiful quiet street in Old City. It is in a great",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Philadelphia Housing, Rooms, Apartments, Sublets",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"moving to\" OR \"just moved\") (\"Philadelphia\" OR \"Pittsburgh\") electricity"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/2204543918/posts/10165842493743919",
+      "url": "https://www.facebook.com/groups/2204543918/posts/10165842493743919",
+      "title": "Northeast Philly and Surrounding Area - Facebook",
+      "snippet": "Utilities: • Gas and heat INCLUDED in rent. Electricity paid separately 📍 Philadelphia, PA 19115 call to schedule your private tour! Office:",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Northeast Philly and Surrounding Area",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"moving to\" OR \"just moved\") (\"Philadelphia\" OR \"Pittsburgh\") electricity"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/2204543918/posts/10165841412983919",
+      "url": "https://www.facebook.com/groups/2204543918/posts/10165841412983919",
+      "title": "Northeast Philly and Surrounding Area - Facebook",
+      "snippet": "At On Point Cleaning & Moving, we help Philadelphia households transition smoothly with professional moving and cleaning support. Let us",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Northeast Philly and Surrounding Area",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"moving to\" OR \"just moved\") (\"Philadelphia\" OR \"Pittsburgh\") electricity"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/802261293856504/posts/2392684281480856",
+      "url": "https://www.facebook.com/groups/802261293856504/posts/2392684281480856",
+      "title": "North Philadelphia early 1900's - Facebook",
+      "snippet": "We Have It A COMPLETE LNE OF Columbia GRAFONOLAS AND RECORDS Always on Hand \"Cohen on the 'Phone The Logan Gift Shop. JOHN C.DOTTERT The",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Antique Photography 1839-1930- Tintypes, Ambrotype, daguerreotype, etc",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"Columbia Gas\" OR \"PGW\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/528042172315847/posts/1763362985450420",
+      "url": "https://www.facebook.com/groups/528042172315847/posts/1763362985450420",
+      "title": "Need oven handyman before Christmas in Westmoreland - Facebook",
+      "snippet": "It is not a Columbia Gas issue as the rest of the house has gas. Just need a technician/contractor familiar with appliance work.",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "across Westmoreland",
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"Columbia Gas\" OR \"PGW\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/Hostivice/posts/40762957983349876",
+      "url": "https://www.facebook.com/groups/Hostivice/posts/40762957983349876",
+      "title": "Moving, Transport, Freight shipping, Movers — fast, high-quality ...",
+      "snippet": "We serve Philadelphia & New Jersey with top-rated, professional, and affordable services: ⏰📞 1-800-730-1981",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Hostivice.cz",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"moving to\" OR \"just moved\") (\"Philadelphia\" OR \"Pittsburgh\") electricity"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -428,7 +1141,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -437,50 +1150,111 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/BackMountainCommunityPage/posts/2519016661838773",
-      "url": "https://www.facebook.com/groups/BackMountainCommunityPage/posts/2519016661838773",
-      "title": "Is anyone else seeing crazy UGI bills - Facebook",
-      "snippet": "Got mine last week total 450.00 for both gas and electric. Gas went up 120.00 from last bill. Last months total bill was 327.00.",
+      "id": "https://www.facebook.com/groups/universityofpittsburghoffcampushousingroommates/posts/1509754664451571",
+      "url": "https://www.facebook.com/groups/universityofpittsburghoffcampushousingroommates/posts/1509754664451571",
+      "title": "Looking for someone to take over my lease! Spacious bedroom ...",
+      "snippet": "I'm planning to move out of Pittsburgh and looking for someone to take over my lease. I live in a 2-bedroom apartment and my room is",
       "source": "Facebook",
       "context": "facebook.com",
-      "group": "The Back Mountain Community Page",
+      "group": "University of Pittsburgh Off Campus Housing & Roommates",
       "posted": "2026-12-19",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "queries": [
-        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"UGI\" OR \"Peoples Natural Gas\")"
+        "site:facebook.com/groups (\"moving to\" OR \"just moved\") (\"Philadelphia\" OR \"Pittsburgh\") electricity"
       ],
       "rules": {
-        "accepted": true,
-        "semantic_accepted": true,
-        "reason": "accepted",
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
         "host": true,
-        "keyword": true,
+        "keyword": false,
         "pennsylvania": true,
-        "lead": true,
-        "hard_exclusion": false,
-        "version": "993d5254e647",
-        "freshness": "fresh"
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
       },
       "production": {
-        "accepted": true,
+        "accepted": false,
         "source": "rules",
-        "reason": "accepted"
+        "reason": "keyword"
       }
     },
     {
-      "id": "https://www.facebook.com/groups/1538483459790554/posts/4101905216781686",
-      "url": "https://www.facebook.com/groups/1538483459790554/posts/4101905216781686",
-      "title": "Is Your Water Heater Temperature Set Too High for Family Safety?",
-      "snippet": "UGI Utilities, Inc. Your water heater should be turned down from 150°F to 120°F for safety and energy efficiency purposes. degrees is",
+      "id": "https://www.facebook.com/groups/2516316142044475/posts/3164564220552994",
+      "url": "https://www.facebook.com/groups/2516316142044475/posts/3164564220552994",
+      "title": "Looking for gas stations in Ohio - Facebook",
+      "snippet": "Here is a running/live google maps of all the Ohio e85/flex fuel stations I could find in my travels and on the government website. Some are no",
       "source": "Facebook",
       "context": "facebook.com",
-      "group": "Professional Plumbers",
+      "group": "Businesses for Sale by Owner",
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"Columbia Gas\" OR \"PGW\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/266764200038618/posts/29274178815537104",
+      "url": "https://www.facebook.com/groups/266764200038618/posts/29274178815537104",
+      "title": "Located in Columbia, PA! A great deal, never used still in the box ...",
+      "snippet": "Located in Columbia, PA! A great deal, never used still in the box. Save thousands before Christmas. Get it something warm your whole family",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "York County PA - Buy & Sell",
       "posted": "2026-12-19",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "queries": [
-        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"UGI\" OR \"Peoples Natural Gas\")"
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"Columbia Gas\" OR \"PGW\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/968341621158570/posts/1651665972826128",
+      "url": "https://www.facebook.com/groups/968341621158570/posts/1651665972826128",
+      "title": "LF: 2 bedroom bare or furnished, but at least with AC and ...",
+      "snippet": "-The complex has a non-smoking rule -We are responsible for splitting the costs of Electricity, water/sewage, gas, and internet •Available July 1st move in at",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "DMCI Homes - PASIG - PRISMA, ALLEGRA, BRIXTON, FAIRLANE FOR SALE/RENT",
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"moving to\" OR \"just moved\") (\"Philadelphia\" OR \"Pittsburgh\") electricity"
       ],
       "rules": {
         "accepted": false,
@@ -491,7 +1265,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -500,35 +1274,129 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/1243807159301590/posts/3075974639418157",
-      "url": "https://www.facebook.com/groups/1243807159301590/posts/3075974639418157",
-      "title": "Intersection of Hanover and East St at night - Facebook",
-      "snippet": "I live right around the corner. We look forward to their display every year. I've also been dyinnnnggggg to know what their electric bill is",
+      "id": "https://www.facebook.com/groups/apartments.philadelpha/posts/2351298892327719",
+      "url": "https://www.facebook.com/groups/apartments.philadelpha/posts/2351298892327719",
+      "title": "LEASE TAKEOVER – MANAYUNK, PHILADELPHIA! - Facebook",
+      "snippet": "LEASE TAKEOVER – MANAYUNK, PHILADELPHIA! Looking for someone to take over my lease ASAP through July 1st! (must be female) 290 Greenough",
       "source": "Facebook",
       "context": "facebook.com",
-      "group": "Pottstown Chit, Chat, & Shit",
-      "posted": "2026-12-18",
+      "group": "Philadelphia Apartments and Housing NO SPAM",
+      "posted": "2026-12-19",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"moving to\" OR \"just moved\") (\"Philadelphia\" OR \"Pittsburgh\") electricity"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "context": "facebook.com",
+      "first_seen": "2026-12-20",
+      "group": "The Back Mountain Community Page",
+      "id": "https://www.facebook.com/groups/BackMountainCommunityPage/posts/2519016661838773",
+      "last_seen": "2026-12-20",
+      "posted": "2026-12-19",
+      "production": {
+        "accepted": true,
+        "reason": "accepted",
+        "source": "rules"
+      },
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"UGI\" OR \"Peoples Natural Gas\")"
+      ],
+      "rules": {
+        "accepted": true,
+        "freshness": "fresh",
+        "hard_exclusion": false,
+        "host": true,
+        "keyword": true,
+        "lead": true,
+        "pennsylvania": true,
+        "reason": "accepted",
+        "semantic_accepted": true,
+        "version": "993d5254e647"
+      },
+      "snippet": "Got mine last week total 450.00 for both gas and electric. Gas went up 120.00 from last bill. Last months total bill was 327.00.",
+      "source": "Facebook",
+      "title": "Is anyone else seeing crazy UGI bills - Facebook",
+      "url": "https://www.facebook.com/groups/BackMountainCommunityPage/posts/2519016661838773"
+    },
+    {
+      "context": "facebook.com",
+      "first_seen": "2026-12-20",
+      "group": "Professional Plumbers",
+      "id": "https://www.facebook.com/groups/1538483459790554/posts/4101905216781686",
+      "last_seen": "2026-12-20",
+      "posted": "2026-12-19",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"UGI\" OR \"Peoples Natural Gas\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "hard_exclusion": true,
+        "host": true,
+        "keyword": true,
+        "lead": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
+        "version": "993d5254e647"
+      },
+      "snippet": "UGI Utilities, Inc. Your water heater should be turned down from 150°F to 120°F for safety and energy efficiency purposes. degrees is",
+      "source": "Facebook",
+      "title": "Is Your Water Heater Temperature Set Too High for Family Safety?",
+      "url": "https://www.facebook.com/groups/1538483459790554/posts/4101905216781686"
+    },
+    {
+      "context": "facebook.com",
+      "first_seen": "2026-12-20",
+      "group": "Pottstown Chit, Chat, & Shit",
+      "id": "https://www.facebook.com/groups/1243807159301590/posts/3075974639418157",
+      "last_seen": "2026-12-20",
+      "posted": "2026-12-18",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups/1243807159301590 (\"electric bill\" OR \"gas bill\" OR \"supplier\" OR \"rate\")"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": true,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": false,
-        "hard_exclusion": true,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "993d5254e647"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "I live right around the corner. We look forward to their display every year. I've also been dyinnnnggggg to know what their electric bill is",
+      "source": "Facebook",
+      "title": "Intersection of Hanover and East St at night - Facebook",
+      "url": "https://www.facebook.com/groups/1243807159301590/posts/3075974639418157"
     },
     {
       "id": "https://www.facebook.com/groups/1297175061408962/posts/1927010095092119",
@@ -553,7 +1421,162 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/101197703295876/posts/29513630571625866",
+      "url": "https://www.facebook.com/groups/101197703295876/posts/29513630571625866",
+      "title": "I'm reaching out to see if anyone going trough Franconia in the ...",
+      "snippet": "I start at 8am but I'll go early if I can catch a ride and could help with gas. Please feel free to share this post, I appreciate any help.",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Bethlehem NH USA Local Chat",
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"Columbia Gas\" OR \"PGW\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/732478193461700/posts/29740856838863783",
+      "url": "https://www.facebook.com/groups/732478193461700/posts/29740856838863783",
+      "title": "I Live in Shamokin & Coal Township PA Area's - Facebook",
+      "snippet": "Yard/Garage Sales LISTINGS ONLY in Columbia County & Surrounding Areas ... gas station — to Shenandoah, Pennsylvania. Boyer's Food Market at",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"Columbia Gas\" OR \"PGW\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/732478193461700/posts/29744608485155285",
+      "url": "https://www.facebook.com/groups/732478193461700/posts/29744608485155285",
+      "title": "I Live in Shamokin & Coal Township PA Area's - Facebook",
+      "snippet": "... gas station — to Shenandoah, Pennsylvania. Boyer's Food Market at ... Columbia championship team. We are so proud of all the hard work",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "",
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"Columbia Gas\" OR \"PGW\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/732478193461700/posts/29741660685450065",
+      "url": "https://www.facebook.com/groups/732478193461700/posts/29741660685450065",
+      "title": "I Live in Shamokin & Coal Township PA Area's - Facebook",
+      "snippet": "... of the Southern Columbia championship team. We are so proud of ... a gas station — to Shenandoah, Pennsylvania. Boyer's Food Market at",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"Columbia Gas\" OR \"PGW\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/732478193461700/posts/29741946742088126",
+      "url": "https://www.facebook.com/groups/732478193461700/posts/29741946742088126",
+      "title": "I Live in Shamokin & Coal Township PA Area's - Facebook",
+      "snippet": "Bill Anoia and 11 others. 12 reactions ·. 10 comments. ·. 2 shares ... a gas station — to Shenandoah, Pennsylvania. Boyer's Food Market at",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"Columbia Gas\" OR \"PGW\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -584,7 +1607,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -615,7 +1638,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -624,66 +1647,66 @@
       }
     },
     {
+      "context": "facebook.com",
+      "first_seen": "2026-12-20",
+      "group": "Tucker's Cove and Webbs Reserve at Babcock Ranch Community Group",
       "id": "https://www.facebook.com/groups/1059008941607902/posts/2349027185939398",
-      "url": "https://www.facebook.com/groups/1059008941607902/posts/2349027185939398",
-      "title": "Hometown Holidays in Babcock Ranch: Ice Skating, Live Music, and ...",
+      "last_seen": "2026-12-20",
+      "posted": "2026-12-20",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"UGI\" OR \"Peoples Natural Gas\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "hard_exclusion": true,
+        "host": true,
+        "keyword": true,
+        "lead": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
+        "version": "993d5254e647"
+      },
       "snippet": "We're also excited to introduce an innovative collaboration with Peoples Gas, bringing natural gas energy solutions to our Hometown Holidays",
       "source": "Facebook",
-      "context": "facebook.com",
-      "group": "Tucker's Cove and Webbs Reserve at Babcock Ranch Community Group",
-      "posted": "2026-12-20",
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
-      "queries": [
-        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"UGI\" OR \"Peoples Natural Gas\")"
-      ],
-      "rules": {
-        "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
-        "host": true,
-        "keyword": true,
-        "pennsylvania": false,
-        "lead": false,
-        "hard_exclusion": true,
-        "version": "993d5254e647"
-      },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "title": "Hometown Holidays in Babcock Ranch: Ice Skating, Live Music, and ...",
+      "url": "https://www.facebook.com/groups/1059008941607902/posts/2349027185939398"
     },
     {
-      "id": "https://www.facebook.com/groups/1524946318062565/posts/2283475108876345",
-      "url": "https://www.facebook.com/groups/1524946318062565/posts/2283475108876345",
-      "title": "Hometown Holidays at Babcock Ranch - Facebook",
-      "snippet": "Pricing: • $15 - Adults • $7 - Kids (12 & Under) Thursday: 4 PM - 9 PM … bringing natural gas energy solutions to our Hometown Holidays",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "Babcock Ranch Official Neighbors, Residents and Newcomers",
-      "posted": "2026-12-20",
       "first_seen": "2026-12-20",
+      "group": "Babcock Ranch Official Neighbors, Residents and Newcomers",
+      "id": "https://www.facebook.com/groups/1524946318062565/posts/2283475108876345",
       "last_seen": "2026-12-20",
+      "posted": "2026-12-20",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"UGI\" OR \"Peoples Natural Gas\")"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": true,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": false,
-        "hard_exclusion": true,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "993d5254e647"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "Pricing: • $15 - Adults • $7 - Kids (12 & Under) Thursday: 4 PM - 9 PM … bringing natural gas energy solutions to our Hometown Holidays",
+      "source": "Facebook",
+      "title": "Hometown Holidays at Babcock Ranch - Facebook",
+      "url": "https://www.facebook.com/groups/1524946318062565/posts/2283475108876345"
     },
     {
       "id": "https://www.facebook.com/groups/WhatsHappeningInWichita/posts/3904709726336597",
@@ -708,7 +1731,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -717,18 +1740,18 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/670795686276808/posts/29789754727287517",
-      "url": "https://www.facebook.com/groups/670795686276808/posts/29789754727287517",
-      "title": "Good Day Naturall Gas Heated a 2600 Sq Ft Home ...",
-      "snippet": "If you are thinking of converting to natural gas and Don't know where to start give us a call and we can help with the planning and execution.",
+      "id": "https://www.facebook.com/groups/393629834065068/posts/29611004465234217",
+      "url": "https://www.facebook.com/groups/393629834065068/posts/29611004465234217",
+      "title": "Has anyone had issues with a big jump in their gas bill? - Facebook",
+      "snippet": "Bill Projection $1,412.48. I paid $156.46 … my gas bill is $285.94. has anyone gotten an extremely high gas bill from Columbia gas this month?",
       "source": "Facebook",
       "context": "facebook.com",
-      "group": "GLADWIN COUNTY RESALE",
-      "posted": "2026-12-20",
+      "group": "AGL Energy Bad Experiences",
+      "posted": "2026-12-19",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "queries": [
-        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"UGI\" OR \"Peoples Natural Gas\")"
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"Columbia Gas\" OR \"PGW\") Pennsylvania"
       ],
       "rules": {
         "accepted": false,
@@ -737,9 +1760,9 @@
         "host": true,
         "keyword": true,
         "pennsylvania": false,
-        "lead": false,
-        "hard_exclusion": true,
-        "version": "993d5254e647"
+        "lead": true,
+        "hard_exclusion": false,
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -750,8 +1773,8 @@
     {
       "id": "https://www.facebook.com/groups/cnnmediaintelnew/posts/1683597286742670",
       "url": "https://www.facebook.com/groups/cnnmediaintelnew/posts/1683597286742670",
-      "title": "Electricity Disruptions Reported Across Allegheny County",
-      "snippet": "Duquesne Light Company reporting power outages in the following Pittsburgh neighborhoods. Beechview - 364 customers Carrick - 133 customers.",
+      "title": "Hanni on Facebook: \"Power Outage in Pittsburgh Today: Electricity Disruptions Reported Across Allegheny County\"",
+      "snippet": "# Hanni on Facebook: \"Power Outage in Pittsburgh Today: Electricity Disruptions Reported Across Allegheny County\"\nPower Outage in Pittsburgh Today: Electricity Disruptions Reported Across Allegheny County\n- Author: Hanni\n- Group: Media Intel\n- Posted: 2026-12-19T18:23:20+00:00\n- Shared link: Power O…",
       "source": "Facebook",
       "context": "facebook.com",
       "group": "Media Intel",
@@ -759,7 +1782,8 @@
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
       "queries": [
-        "site:facebook.com/groups (\"high electric bill\" OR \"bill doubled\") (\"Duquesne Light\" OR \"West Penn Power\")"
+        "site:facebook.com/groups (\"high electric bill\" OR \"bill doubled\") (\"Duquesne Light\" OR \"West Penn Power\")",
+        "site:facebook.com/groups (\"moving to\" OR \"just moved\") (\"Philadelphia\" OR \"Pittsburgh\") electricity"
       ],
       "rules": {
         "accepted": false,
@@ -770,12 +1794,136 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "intent"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/222096278277072/posts/2685938385226170",
+      "url": "https://www.facebook.com/groups/222096278277072/posts/2685938385226170",
+      "title": "HOW MUCH? 25% increase in January of ENERGY BILLS. Im ...",
+      "snippet": "It offers advice via 'Penny's Bill Check': pay by direct debit to save ~£160/year, check when your price resets, and call your supplier early if",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Business moms",
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"moving to\" OR \"just moved\") (\"Philadelphia\" OR \"Pittsburgh\") electricity"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
+    },
+    {
+      "context": "facebook.com",
+      "first_seen": "2026-12-20",
+      "group": "GLADWIN COUNTY RESALE",
+      "id": "https://www.facebook.com/groups/670795686276808/posts/29789754727287517",
+      "last_seen": "2026-12-20",
+      "posted": "2026-12-20",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"UGI\" OR \"Peoples Natural Gas\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "hard_exclusion": true,
+        "host": true,
+        "keyword": true,
+        "lead": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
+        "version": "993d5254e647"
+      },
+      "snippet": "If you are thinking of converting to natural gas and Don't know where to start give us a call and we can help with the planning and execution.",
+      "source": "Facebook",
+      "title": "Good Day Naturall Gas Heated a 2600 Sq Ft Home ...",
+      "url": "https://www.facebook.com/groups/670795686276808/posts/29789754727287517"
+    },
+    {
+      "id": "https://www.facebook.com/groups/2894805220822102/posts/4280380635597880",
+      "url": "https://www.facebook.com/groups/2894805220822102/posts/4280380635597880",
+      "title": "Free solar program eligibility checks for Pottstown homeowners",
+      "snippet": "No upfront cost solar programs let homeowners get panels installed for $0 down by leasing them or bundling the cost into a mortgage,",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "POTTSTOWN TALK",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"moving to\" OR \"just moved\") (\"Philadelphia\" OR \"Pittsburgh\") electricity"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/550716301699710/posts/28869718729372755",
+      "url": "https://www.facebook.com/groups/550716301699710/posts/28869718729372755",
+      "title": "Drilling angle on data center power: south of Socorro, New Mexico ...",
+      "snippet": "GeoEnergy reports the project is expected to be running by 2030. Columbia Gas Transmission filed with FERC ・ totaling 15,400 horsepower ・ a",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Oilfield Jobs, Housing and Job Fairs",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"Columbia Gas\" OR \"PGW\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
       }
     },
     {
@@ -801,7 +1949,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -810,35 +1958,35 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/1243807159301590/posts/3072884319727189",
-      "url": "https://www.facebook.com/groups/1243807159301590/posts/3072884319727189",
-      "title": "Certified mobile mechanic services in Pottstown area - Facebook",
-      "snippet": "Our company has a very low turn around rate, our technicians are qualified in the field and have an average of 3 years with the company.",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "Pottstown Chit, Chat, & Shit",
-      "posted": "2026-12-16",
       "first_seen": "2026-12-20",
+      "group": "Pottstown Chit, Chat, & Shit",
+      "id": "https://www.facebook.com/groups/1243807159301590/posts/3072884319727189",
       "last_seen": "2026-12-20",
+      "posted": "2026-12-16",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups/1243807159301590 (\"electric bill\" OR \"gas bill\" OR \"supplier\" OR \"rate\")"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": true,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": false,
-        "hard_exclusion": true,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "993d5254e647"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "Our company has a very low turn around rate, our technicians are qualified in the field and have an average of 3 years with the company.",
+      "source": "Facebook",
+      "title": "Certified mobile mechanic services in Pottstown area - Facebook",
+      "url": "https://www.facebook.com/groups/1243807159301590/posts/3072884319727189"
     },
     {
       "id": "https://www.facebook.com/groups/1243807159301590/posts/3073469209668700",
@@ -863,7 +2011,38 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/Russian.Philadelphia.PA/posts/32348907528051007",
+      "url": "https://www.facebook.com/groups/Russian.Philadelphia.PA/posts/32348907528051007",
+      "title": "Call or text for Estimate: - Facebook",
+      "snippet": "Call or text for Estimate: 267-367-1942 Philadelphia and a 30-mile radius. 📞 Call: 215-827-6676",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Русская Филадельфия  Russian Philadelphia",
+      "posted": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"moving to\" OR \"just moved\") (\"Philadelphia\" OR \"Pittsburgh\") electricity"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -894,7 +2073,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -903,35 +2082,35 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/aroundcambriacountypa/posts/29524001170584517",
-      "url": "https://www.facebook.com/groups/aroundcambriacountypa/posts/29524001170584517",
-      "title": "Around Cambria & Surrounding Counties, PA - Facebook",
-      "snippet": "90 Johns St (Peoples Natural Gas Park 1,010 people interested ・ 10 posts a day. Around Cambria & Surrounding Counties, PA 17m ・ 814-266-1133",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "",
-      "posted": "2026-12-19",
       "first_seen": "2026-12-20",
+      "group": "",
+      "id": "https://www.facebook.com/groups/aroundcambriacountypa/posts/29524001170584517",
       "last_seen": "2026-12-20",
+      "posted": "2026-12-19",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"UGI\" OR \"Peoples Natural Gas\")"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": true,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": false,
-        "hard_exclusion": true,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "993d5254e647"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "90 Johns St (Peoples Natural Gas Park 1,010 people interested ・ 10 posts a day. Around Cambria & Surrounding Counties, PA 17m ・ 814-266-1133",
+      "source": "Facebook",
+      "title": "Around Cambria & Surrounding Counties, PA - Facebook",
+      "url": "https://www.facebook.com/groups/aroundcambriacountypa/posts/29524001170584517"
     },
     {
       "id": "https://www.facebook.com/groups/379301529455601/posts/2122566711795732",
@@ -956,7 +2135,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -965,35 +2144,35 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/1833396203573826/posts/4868021316777951",
-      "url": "https://www.facebook.com/groups/1833396203573826/posts/4868021316777951",
-      "title": "ACC just approved a 11.15 increase on Arizona utilities. ...",
-      "snippet": "ACC just approved a 11.15 increase on Arizona utilities. Seniors got a 3.6 percent increase. How the hell are seniors going to absorb more from these",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "LAUGHLIN BULLHEAD COMMUNITY AND VISITOR INFO.",
-      "posted": "2026-12-19",
       "first_seen": "2026-12-20",
+      "group": "LAUGHLIN BULLHEAD COMMUNITY AND VISITOR INFO.",
+      "id": "https://www.facebook.com/groups/1833396203573826/posts/4868021316777951",
       "last_seen": "2026-12-20",
+      "posted": "2026-12-19",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"UGI\" OR \"Peoples Natural Gas\")"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": true,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": false,
-        "hard_exclusion": true,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "993d5254e647"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "ACC just approved a 11.15 increase on Arizona utilities. Seniors got a 3.6 percent increase. How the hell are seniors going to absorb more from these",
+      "source": "Facebook",
+      "title": "ACC just approved a 11.15 increase on Arizona utilities. ...",
+      "url": "https://www.facebook.com/groups/1833396203573826/posts/4868021316777951"
     },
     {
       "id": "https://www.facebook.com/groups/RailfanningAdventures/posts/29442655318688570",
@@ -1018,7 +2197,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -1027,35 +2206,97 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/theofficialbigbackcommunity/posts/10166103504744813",
-      "url": "https://www.facebook.com/groups/theofficialbigbackcommunity/posts/10166103504744813",
-      "title": "# This is the appliance in your home that doubles ...",
-      "snippet": "Also, if there is a natural gas service in your area, investigate the cost of converting to a gas system. Clothes washers and dryers spin that kilowatt",
+      "id": "https://www.facebook.com/groups/pittsburgh.rooms/posts/1921241875561784",
+      "url": "https://www.facebook.com/groups/pittsburgh.rooms/posts/1921241875561784",
+      "title": "900 SQFT 1 BEDROOM APARTMENT - Facebook",
+      "snippet": "Hey everyone! I'm looking to transfer the lease to my apartment in downtown Pittsburgh. All the details and photos are listed below, please don'",
       "source": "Facebook",
       "context": "facebook.com",
-      "group": "Black Peoples cakes & Recipes",
+      "group": "Pittsburgh roommates, rooms, subleases and shares",
       "posted": "2026-12-19",
       "first_seen": "2026-12-20",
       "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"moving to\" OR \"just moved\") (\"Philadelphia\" OR \"Pittsburgh\") electricity"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/YonkersNewswire/posts/4724744724449735",
+      "url": "https://www.facebook.com/groups/YonkersNewswire/posts/4724744724449735",
+      "title": "**REAL ESTATE NEWSWIRE:** That's it, I'm going to live in a bank ...",
+      "snippet": "If you need another reason to move to Pittsburgh, here is a quick Real Estate Market Update and a 2025 Outlook: Pittsburgh continues to",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Yonkers Newswire",
+      "posted": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "queries": [
+        "site:facebook.com/groups (\"moving to\" OR \"just moved\") (\"Philadelphia\" OR \"Pittsburgh\") electricity"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "6a6e9f61fbea"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "context": "facebook.com",
+      "first_seen": "2026-12-20",
+      "group": "Black Peoples cakes & Recipes",
+      "id": "https://www.facebook.com/groups/theofficialbigbackcommunity/posts/10166103504744813",
+      "last_seen": "2026-12-20",
+      "posted": "2026-12-19",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"natural gas bill\" OR \"gas rate\") (\"UGI\" OR \"Peoples Natural Gas\")"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": true,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": false,
-        "hard_exclusion": true,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "993d5254e647"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "Also, if there is a natural gas service in your area, investigate the cost of converting to a gas system. Clothes washers and dryers spin that kilowatt",
+      "source": "Facebook",
+      "title": "# This is the appliance in your home that doubles ...",
+      "url": "https://www.facebook.com/groups/theofficialbigbackcommunity/posts/10166103504744813"
     },
     {
       "id": "https://www.facebook.com/groups/1113516743525984/posts/1719753036235682",
@@ -1080,7 +2321,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -1204,7 +2445,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -1235,7 +2476,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -1328,7 +2569,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -1359,7 +2600,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -1452,7 +2693,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -1483,7 +2724,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -1545,7 +2786,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -1576,7 +2817,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -1638,7 +2879,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -1700,7 +2941,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -1762,7 +3003,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -1886,7 +3127,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -2073,7 +3314,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -2135,7 +3376,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -2322,7 +3563,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -2570,7 +3811,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -2632,7 +3873,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -2725,7 +3966,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -2911,7 +4152,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -3067,7 +4308,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -3160,7 +4401,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -3191,7 +4432,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -3506,7 +4747,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -3537,7 +4778,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -3600,7 +4841,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -3631,7 +4872,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -3662,7 +4903,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -3756,7 +4997,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -3787,7 +5028,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -3818,7 +5059,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -3912,7 +5153,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -3974,7 +5215,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -4005,7 +5246,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -4036,7 +5277,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -4098,7 +5339,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -4226,7 +5467,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -4352,7 +5593,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -4448,7 +5689,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -4479,7 +5720,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -4510,7 +5751,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -4638,7 +5879,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -4669,7 +5910,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -4700,7 +5941,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -4793,7 +6034,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -4888,7 +6129,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -4950,7 +6191,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -5043,7 +6284,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -5074,7 +6315,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -5136,7 +6377,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -5167,7 +6408,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -5198,7 +6439,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -5229,7 +6470,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -5260,7 +6501,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -5353,7 +6594,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -5384,7 +6625,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -5446,7 +6687,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -5570,7 +6811,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -5601,7 +6842,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -5632,7 +6873,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -5663,7 +6904,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -5757,7 +6998,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -5819,7 +7060,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -5881,7 +7122,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -5943,7 +7184,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -5974,7 +7215,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6036,7 +7277,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6067,7 +7308,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6098,7 +7339,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6222,7 +7463,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6253,7 +7494,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6284,7 +7525,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6408,7 +7649,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6439,7 +7680,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6502,7 +7743,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6564,7 +7805,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6595,7 +7836,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6688,7 +7929,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6719,7 +7960,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6750,7 +7991,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6812,7 +8053,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6843,7 +8084,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6875,7 +8116,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6906,7 +8147,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6937,7 +8178,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6968,7 +8209,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -6999,7 +8240,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -7030,7 +8271,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -7092,7 +8333,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -7123,7 +8364,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -7185,7 +8426,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -7216,7 +8457,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -7247,7 +8488,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -7278,7 +8519,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -7340,7 +8581,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -7464,7 +8705,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -7526,7 +8767,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -7619,7 +8860,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -7681,7 +8922,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -7836,7 +9077,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -7898,7 +9139,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -7929,7 +9170,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -8053,7 +9294,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -8084,7 +9325,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -8149,7 +9390,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -8242,7 +9483,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -8306,7 +9547,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -8399,7 +9640,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -8430,7 +9671,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -8461,7 +9702,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -8709,7 +9950,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -8740,7 +9981,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -8771,7 +10012,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -8802,7 +10043,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -8864,7 +10105,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -9050,7 +10291,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -9112,7 +10353,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -9143,7 +10384,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -9178,7 +10419,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -9210,7 +10451,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -9305,7 +10546,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -9337,7 +10578,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -9430,7 +10671,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -9461,7 +10702,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -9492,7 +10733,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -9586,7 +10827,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -9617,7 +10858,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -9679,7 +10920,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -9778,7 +11019,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -9902,7 +11143,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -10026,7 +11267,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -10244,7 +11485,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -10276,7 +11517,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -10338,7 +11579,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -10431,7 +11672,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -10462,7 +11703,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -10586,7 +11827,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -10617,7 +11858,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -10741,7 +11982,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -10772,7 +12013,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -10803,7 +12044,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -10834,7 +12075,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -10865,7 +12106,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -10958,7 +12199,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -10989,7 +12230,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -11020,7 +12261,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -11114,7 +12355,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -11145,7 +12386,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -11238,7 +12479,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -11269,7 +12510,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -11300,7 +12541,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -11333,7 +12574,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -11457,7 +12698,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -11488,7 +12729,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -11519,7 +12760,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -11550,7 +12791,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -11768,7 +13009,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -11799,7 +13040,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -11830,7 +13071,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -11861,7 +13102,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -11892,7 +13133,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -11923,7 +13164,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -12047,7 +13288,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -12078,7 +13319,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -13260,7 +14501,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
@@ -13415,7 +14656,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "993d5254e647"
+        "version": "6a6e9f61fbea"
       },
       "production": {
         "accepted": false,
