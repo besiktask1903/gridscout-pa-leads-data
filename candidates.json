@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T13:35:44Z",
-  "count": 773,
+  "updated": "2026-12-22T22:47:45Z",
+  "count": 799,
   "candidates": [
     {
       "id": "https://www.facebook.com/groups/1805965986426027/posts/2943933619295919",
@@ -25,12 +25,74 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/2182427265881256/posts/2379479716176009",
+      "url": "https://www.facebook.com/groups/2182427265881256/posts/2379479716176009",
+      "title": "looking to trade for snow globe. Hershey / harrisburg area. - Facebook",
+      "snippet": "You can find local Needoh trades around Allentown PA and people in PA recommend joining the needoh hunters pa bst & trade group.",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "PA NeeDoh Hunters",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups (\"PPL rate\" OR \"PPL supplier\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/corfugrapevine/posts/10164408433083462",
+      "url": "https://www.facebook.com/groups/corfugrapevine/posts/10164408433083462",
+      "title": "Would anyone like to share which electricity supplier they use",
+      "snippet": "I defaulted to the PPL rate of about $.125 per kilowatt. When I checked suppliers that looked somewhat resonable. Most were over $.11. Pleasant",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "The Corfu Grapevine",
+      "posted": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups (\"PPL rate\" OR \"PPL supplier\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": true,
+        "hard_exclusion": false,
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
       }
     },
     {
@@ -65,35 +127,35 @@
       "url": "https://www.facebook.com/groups/eliteblackbusinesshtx/posts/2162007124402263"
     },
     {
-      "id": "https://www.facebook.com/groups/992421621247746/posts/2582360078920551",
-      "url": "https://www.facebook.com/groups/992421621247746/posts/2582360078920551",
-      "title": "What is the typical solar installation referral payment rate? - Facebook",
-      "snippet": "We pay anywhere from 3% to 5%. $100 per kW of solar installed up to $1000! referal fees tend to run between $700 & $1000! $500-$1,000 per",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "DFW Solar",
-      "posted": "2026-12-17",
       "first_seen": "2026-12-22",
+      "group": "DFW Solar",
+      "id": "https://www.facebook.com/groups/992421621247746/posts/2582360078920551",
       "last_seen": "2026-12-22",
+      "posted": "2026-12-17",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"Penelec rate\" OR \"Met-Ed rate\")"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": true,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": false,
-        "hard_exclusion": true,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "233488c3f765"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "We pay anywhere from 3% to 5%. $100 per kW of solar installed up to $1000! referal fees tend to run between $700 & $1000! $500-$1,000 per",
+      "source": "Facebook",
+      "title": "What is the typical solar installation referral payment rate? - Facebook",
+      "url": "https://www.facebook.com/groups/992421621247746/posts/2582360078920551"
     },
     {
       "context": "facebook.com",
@@ -127,6 +189,68 @@
       "url": "https://www.facebook.com/groups/smallbusinessdubai/posts/30151219311129462"
     },
     {
+      "id": "https://www.facebook.com/groups/schertzhomebizowners/posts/30105684912390049",
+      "url": "https://www.facebook.com/groups/schertzhomebizowners/posts/30105684912390049",
+      "title": "Tree Removal & Trim Available with Brush Hauling - Facebook",
+      "snippet": "$1100 Day rate tree service … $200 an hour bucket truck tree trimming service, or tree removal. got cut down by penelec..",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Schertz-Cibolo-Universal City Small Business Networking",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups (\"Penelec rate\" OR \"Met-Ed rate\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1744507389170877/posts/4613807358907518",
+      "url": "https://www.facebook.com/groups/1744507389170877/posts/4613807358907518",
+      "title": "Tired of rising electricity bills? Let the SUN work for you! ☀️ Invest ...",
+      "snippet": "Beat the power company rate hikes with affordable solar power. After a 12% increase in 2022, an 18% increase after Hurricane Ian in 2023,",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Pidigan abra buy and sell legit sellers",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups (\"Penelec rate\" OR \"Met-Ed rate\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": true,
+        "hard_exclusion": false,
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
+    },
+    {
       "context": "facebook.com",
       "first_seen": "2026-12-22",
       "group": "Calinan, Tugbok, Mintal, Catalunan Online Sellers",
@@ -158,14 +282,14 @@
       "url": "https://www.facebook.com/groups/170403241884214/posts/1552715566986301"
     },
     {
-      "id": "https://www.facebook.com/groups/335103792746637/posts/1169251899331818",
-      "url": "https://www.facebook.com/groups/335103792746637/posts/1169251899331818",
-      "title": "Taz Drew on Facebook: \"$37/hr and $12/trip. So sad! 6 hours 162 miles 1 charge. Includes personal + uber miles. 100% to 5% …\"",
-      "snippet": "# Comments\n- John Lopez: In one second I can calculate the hourly pro rate on a trip, as well as amount per mile, without an app, all in my head.\n- Andrew Westerheim: “When you focus on mileage pay only, an hourly rate works itself out!” This is absolutely false. Context matters, of course, but $/mi…",
+      "id": "https://www.facebook.com/groups/459202177892293/posts/2636247306854425",
+      "url": "https://www.facebook.com/groups/459202177892293/posts/2636247306854425",
+      "title": "The True Cost of Washing Machines: Energy Labels Explained",
+      "snippet": "An electric water heater tops the list at about $487 a year. Electric heat and air conditioning come next, at about $447 and $417 comments · 1",
       "source": "Facebook",
       "context": "facebook.com",
-      "group": "UBER DRIVERS & UBER EATS GROUP",
-      "posted": "2026-12-20",
+      "group": "This is Keighley",
+      "posted": "2026-12-21",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "queries": [
@@ -180,13 +304,44 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "geography"
       }
+    },
+    {
+      "context": "facebook.com",
+      "first_seen": "2026-12-22",
+      "group": "UBER DRIVERS & UBER EATS GROUP",
+      "id": "https://www.facebook.com/groups/335103792746637/posts/1169251899331818",
+      "last_seen": "2026-12-22",
+      "posted": "2026-12-20",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
+      "queries": [
+        "site:facebook.com/groups (\"Penelec rate\" OR \"Met-Ed rate\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "hard_exclusion": true,
+        "host": true,
+        "keyword": true,
+        "lead": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
+        "version": "233488c3f765"
+      },
+      "snippet": "# Comments\n- John Lopez: In one second I can calculate the hourly pro rate on a trip, as well as amount per mile, without an app, all in my head.\n- Andrew Westerheim: “When you focus on mileage pay only, an hourly rate works itself out!” This is absolutely false. Context matters, of course, but $/mi…",
+      "source": "Facebook",
+      "title": "Taz Drew on Facebook: \"$37/hr and $12/trip. So sad! 6 hours 162 miles 1 charge. Includes personal + uber miles. 100% to 5% …\"",
+      "url": "https://www.facebook.com/groups/335103792746637/posts/1169251899331818"
     },
     {
       "context": "facebook.com",
@@ -242,7 +397,38 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/1799220650336247/posts/4734334150158201",
+      "url": "https://www.facebook.com/groups/1799220650336247/posts/4734334150158201",
+      "title": "Sound engineers, church PA debate! Line Array (RCF HDL 6-A) vs ...",
+      "snippet": "Seeking advice for church PA system Our Main worship hall is around 3000 sqft and the ppl is around 100-200, the main PA we gonna setup is 2",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Live Sound Engineer Group",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups (\"PPL rate\" OR \"PPL supplier\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -273,7 +459,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -313,6 +499,68 @@
       "url": "https://www.facebook.com/groups/794628224220965/posts/3103542613329503"
     },
     {
+      "id": "https://www.facebook.com/groups/1830390163936384/posts/4211253785849998",
+      "url": "https://www.facebook.com/groups/1830390163936384/posts/4211253785849998",
+      "title": "SLPP SOCIAL MEDIA MOUTHPIECE",
+      "snippet": "The project is expected to attract more tourists, boost eco-tourism and create economic opportunities while showcasing the country's rich natural heritage.",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "",
+      "posted": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups (\"PPL rate\" OR \"PPL supplier\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/269221841113982/posts/1975140900522059",
+      "url": "https://www.facebook.com/groups/269221841113982/posts/1975140900522059",
+      "title": "SC PROJECT POWER PIPE PMPM LANG 1500 naa pay last",
+      "snippet": "PPL, as the only customer will bulk purchase a predetermined (agreed) amount of the power output in order for the concessionaire to recoup",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Manolo Fortich Motorcycle Parts Buy/Sell/Swap",
+      "posted": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups (\"PPL rate\" OR \"PPL supplier\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
       "id": "https://www.facebook.com/groups/951547104907360/posts/29814601024841917",
       "url": "https://www.facebook.com/groups/951547104907360/posts/29814601024841917",
       "title": "Road blockage on Azalea Rd near Peco Rd due to power poles",
@@ -335,12 +583,43 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "intent"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/188965777784802/posts/30621940964060550",
+      "url": "https://www.facebook.com/groups/188965777784802/posts/30621940964060550",
+      "title": "Reading PA, Community Watch & Surrounding Areas - Facebook",
+      "snippet": "The AWARE Foundation, Inc. is in Blakeslee, PA. 9h",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups/188965777784802 (\"electric bill\" OR \"gas bill\" OR \"supplier\" OR \"rate\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
       }
     },
     {
@@ -366,7 +645,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -406,6 +685,37 @@
       "url": "https://www.facebook.com/groups/101197703295876/posts/29471485562507034"
     },
     {
+      "id": "https://www.facebook.com/groups/1619109521694871/posts/4590940654511728",
+      "url": "https://www.facebook.com/groups/1619109521694871/posts/4590940654511728",
+      "title": "Pipe cleaner in wholesale rates Mahadev paper mart - Facebook",
+      "snippet": "Pipe cleaner in wholesale rates. Dollar General: 50¢ for. Notebook paper $1 for 125 pages • 12 pencils for $0.49 UNSHARPENED 24 pencils for $0.",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "All India Stationery  sales Group",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups (\"PPL rate\" OR \"PPL supplier\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
+    },
+    {
       "id": "https://www.facebook.com/groups/2350406885413177/posts/2677793112674551",
       "url": "https://www.facebook.com/groups/2350406885413177/posts/2677793112674551",
       "title": "Pennsylvania Data Center Resistance - Facebook",
@@ -428,12 +738,43 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "intent"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/468051195877737/posts/1232078679474981",
+      "url": "https://www.facebook.com/groups/468051195877737/posts/1232078679474981",
+      "title": "Pa rate po - Facebook",
+      "snippet": "Are there better suppliers than PPL with the upcoming rate increase? PPL is raising rates effective Dec 1. Are there better suppliers out there",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Aesthetic Wallpaper",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups (\"PPL rate\" OR \"PPL supplier\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
       }
     },
     {
@@ -459,7 +800,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -490,7 +831,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -499,18 +840,80 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/608580552313480/posts/921350907703108",
-      "url": "https://www.facebook.com/groups/608580552313480/posts/921350907703108",
-      "title": "Other posts - No Data Centers",
-      "snippet": "Pennsylvania's Office of Consumer Advocate (OCA)—the independent ... PPL Electric Utilities (PUC Docket No. C-2026-3065756) over how",
+      "id": "https://www.facebook.com/groups/3500444919970118/posts/30550129197908324",
+      "url": "https://www.facebook.com/groups/3500444919970118/posts/30550129197908324",
+      "title": "PINEAPPLE GLAZED HAM   Available nata sa inilogay mga suki",
+      "snippet": "EACH BALL FOR ONLY 125.00❗❗ 1 KILOGRAM- 135.00❗❗ WITH FREE HAMBAG EACH SET   ❌NOT MEAT LOAF TYPE OR SALAMI TYPE❌ #glazedham #ham #",
       "source": "Facebook",
       "context": "facebook.com",
-      "group": "No Data Centers",
-      "posted": "2026-12-15",
+      "group": "TAGA CAMOTES KO ONLINE BUY AND SELL",
+      "posted": "2026-12-21",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "queries": [
         "site:facebook.com/groups (\"PPL rate\" OR \"PPL supplier\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "context": "facebook.com",
+      "first_seen": "2026-12-22",
+      "group": "No Data Centers",
+      "id": "https://www.facebook.com/groups/608580552313480/posts/921350907703108",
+      "last_seen": "2026-12-22",
+      "posted": "2026-12-15",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
+      "queries": [
+        "site:facebook.com/groups (\"PPL rate\" OR \"PPL supplier\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "hard_exclusion": true,
+        "host": true,
+        "keyword": true,
+        "lead": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
+        "version": "233488c3f765"
+      },
+      "snippet": "Pennsylvania's Office of Consumer Advocate (OCA)—the independent ... PPL Electric Utilities (PUC Docket No. C-2026-3065756) over how",
+      "source": "Facebook",
+      "title": "Other posts - No Data Centers",
+      "url": "https://www.facebook.com/groups/608580552313480/posts/921350907703108"
+    },
+    {
+      "id": "https://www.facebook.com/groups/798107244889596/posts/1966372668063042",
+      "url": "https://www.facebook.com/groups/798107244889596/posts/1966372668063042",
+      "title": "New electrical project starts in Trimbakeshwar with fast and reliable ...",
+      "snippet": "Penelec project to enhance electric service in Treasure Lake ... Plots Rate ₹3.75 lakhs per guntha..! Special Features of the",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "ELECTRICIAN HIRING",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups (\"Penelec rate\" OR \"Met-Ed rate\")"
       ],
       "rules": {
         "accepted": false,
@@ -521,7 +924,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -552,7 +955,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -561,35 +964,35 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/227646875084988/posts/1878606079989051",
-      "url": "https://www.facebook.com/groups/227646875084988/posts/1878606079989051",
-      "title": "Mike Morris on Facebook: \"The Village increased our village tax rate by 18.9% year over year. The village needs to rein in its…\"",
-      "snippet": "# Comments\n- Ian Haas: The Village did not increase the taxes by 18.9% or anything even remotely close to that this year. You are probably looking at your tax bill for your property. My guess is your home value increased due to the reassessment this year. Happy to answer questions.\n- Lisa Olson: The…",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "BELLEVILLE WISCONSIN INFORMATION PAGE",
-      "posted": "2026-12-17",
       "first_seen": "2026-12-22",
+      "group": "BELLEVILLE WISCONSIN INFORMATION PAGE",
+      "id": "https://www.facebook.com/groups/227646875084988/posts/1878606079989051",
       "last_seen": "2026-12-22",
+      "posted": "2026-12-17",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"Penelec rate\" OR \"Met-Ed rate\")"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": true,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": false,
-        "hard_exclusion": true,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "233488c3f765"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "# Comments\n- Ian Haas: The Village did not increase the taxes by 18.9% or anything even remotely close to that this year. You are probably looking at your tax bill for your property. My guess is your home value increased due to the reassessment this year. Happy to answer questions.\n- Lisa Olson: The…",
+      "source": "Facebook",
+      "title": "Mike Morris on Facebook: \"The Village increased our village tax rate by 18.9% year over year. The village needs to rein in its…\"",
+      "url": "https://www.facebook.com/groups/227646875084988/posts/1878606079989051"
     },
     {
       "id": "https://www.facebook.com/groups/1805965986426027/posts/2940602119629069",
@@ -614,12 +1017,74 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/188965777784802/posts/30626452246942755",
+      "url": "https://www.facebook.com/groups/188965777784802/posts/30626452246942755",
+      "title": "Merry Christmas, from the archives of th4 Reading Company itself!",
+      "snippet": "*Reading Company Archive* Merry Christmas from the Reading and Lehigh Railroad, N scale ! The R&L is happy to continue a tradition started",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Reading PA, Community Watch & Surrounding Areas",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups/188965777784802 (\"electric bill\" OR \"gas bill\" OR \"supplier\" OR \"rate\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/589537841912668/posts/2256458181887284",
+      "url": "https://www.facebook.com/groups/589537841912668/posts/2256458181887284",
+      "title": "MA Master 100128 Happy Holidays from Local Solar and Electric ...",
+      "snippet": "the best supplier rate offered is 11.59c per kWh from DirectEnergy, locked in for a 10 month contract. This is 29% lower than RIEnergy's rate.",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Keep it Local - RI",
+      "posted": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups (\"PPL rate\" OR \"PPL supplier\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": false,
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
       }
     },
     {
@@ -645,7 +1110,69 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/TampaTalent/posts/2287639585134217",
+      "url": "https://www.facebook.com/groups/TampaTalent/posts/2287639585134217",
+      "title": "Looking for equipment, dj or just lights for a party / event.... We got ...",
+      "snippet": "You can rent party equipment with delivery and setup services from various local suppliers. Some companies offer comprehensive packages,",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Tampa Bay Business Professionals",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups (\"PPL rate\" OR \"PPL supplier\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/188965777784802/posts/30595061990081781",
+      "url": "https://www.facebook.com/groups/188965777784802/posts/30595061990081781",
+      "title": "Lashay Jules on Facebook: \"Some good news for Berks County.\"",
+      "snippet": "# Lashay Jules on Facebook: \"Some good news for Berks County.\"\nSome good news for Berks County.\n- Author: Lashay Jules\n- Group: Reading PA, Community Watch & Surrounding Areas\n- Posted: 2026-12-18T20:09:22+00:00\n- Reactions: 18\n- Comment count: 6\n- Shares: 6\n- Privacy: Public group [...] \n\n## Commen…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Reading PA, Community Watch & Surrounding Areas",
+      "posted": "2026-12-18",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups/188965777784802 (\"electric bill\" OR \"gas bill\" OR \"supplier\" OR \"rate\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -685,6 +1212,68 @@
       "url": "https://www.facebook.com/groups/1805965986426027/posts/2941882652834349"
     },
     {
+      "id": "https://www.facebook.com/groups/pasmallbusinessadvertising/posts/30241707432102223",
+      "url": "https://www.facebook.com/groups/pasmallbusinessadvertising/posts/30241707432102223",
+      "title": "LARRY GROOVE LLC Looking for quality flooring at wholesale ...",
+      "snippet": "Larry Groove LLC, a home remodeling specialist based in Bucks County, Pennsylvania. $2.75 per square foot, noting that the price includes",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Pennsylvania Small Business Advertising",
+      "posted": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups (\"PPL rate\" OR \"PPL supplier\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/pasmallbusinessadvertising/posts/30233818972891069",
+      "url": "https://www.facebook.com/groups/pasmallbusinessadvertising/posts/30233818972891069",
+      "title": "LARRY GROOVE LLC Looking for quality flooring at wholesale ...",
+      "snippet": "Looking for quality flooring at wholesale prices? Luxury Vinyl Plank (LVP) Call today: 215-630-7113 Larry Groove LLC – Home Remodeling",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Pennsylvania Small Business Advertising",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups (\"PPL rate\" OR \"PPL supplier\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": true,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
+      }
+    },
+    {
       "id": "https://www.facebook.com/groups/2343515562674370/posts/3013232275702692",
       "url": "https://www.facebook.com/groups/2343515562674370/posts/3013232275702692",
       "title": "Kevin Hippert on Facebook: \"A few months ago I saw ppl asking about the high flow (blue) hotends and asking if they worth it. Af…\"",
@@ -707,7 +1296,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -738,7 +1327,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -769,7 +1358,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -809,18 +1398,80 @@
       "url": "https://www.facebook.com/groups/515156996071243/posts/2256880601898865"
     },
     {
-      "id": "https://www.facebook.com/groups/savepittsgrove/posts/3743017092523136",
-      "url": "https://www.facebook.com/groups/savepittsgrove/posts/3743017092523136",
-      "title": "If your electric bill has felt out of control lately, 13 states just filed a ...",
-      "snippet": "If your electric bill has felt out of control lately, 13 states just filed a major federal complaint aimed at one of the biggest reasons why.",
+      "id": "https://www.facebook.com/groups/1727975237308459/posts/29116413371371276",
+      "url": "https://www.facebook.com/groups/1727975237308459/posts/29116413371371276",
+      "title": "JB Poultry Services organizes chicken donation from 2 Agri",
+      "snippet": "Trading Poultry Products Supplier and Distribution. Message us today for your poultry needs! 📱 0954 399 3146 📱 0939 851 2004 📱 0917 716 6067",
       "source": "Facebook",
       "context": "facebook.com",
-      "group": "Save Pittsgrove",
-      "posted": "2026-12-17",
+      "group": "Willand Food Network The Pantry",
+      "posted": "2026-12-21",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "queries": [
+        "site:facebook.com/groups (\"PPL rate\" OR \"PPL supplier\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
+      }
+    },
+    {
+      "context": "facebook.com",
+      "first_seen": "2026-12-22",
+      "group": "Save Pittsgrove",
+      "id": "https://www.facebook.com/groups/savepittsgrove/posts/3743017092523136",
+      "last_seen": "2026-12-22",
+      "posted": "2026-12-17",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
+      "queries": [
         "site:facebook.com/groups (\"Penelec rate\" OR \"Met-Ed rate\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "hard_exclusion": false,
+        "host": true,
+        "keyword": true,
+        "lead": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
+        "version": "233488c3f765"
+      },
+      "snippet": "If your electric bill has felt out of control lately, 13 states just filed a major federal complaint aimed at one of the biggest reasons why.",
+      "source": "Facebook",
+      "title": "If your electric bill has felt out of control lately, 13 states just filed a ...",
+      "url": "https://www.facebook.com/groups/savepittsgrove/posts/3743017092523136"
+    },
+    {
+      "id": "https://www.facebook.com/groups/238584898689/posts/10167442114453690",
+      "url": "https://www.facebook.com/groups/238584898689/posts/10167442114453690",
+      "title": "How to stabilize electric costs with solar in Rhode Island - Facebook",
+      "snippet": "Call or text (401) 206-5532 for a free solar check. power is supplied through Pennsylvania-based companies. is now owned by PPL Corp.",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Rumford / East Providence Our Town",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups (\"PPL rate\" OR \"PPL supplier\") Pennsylvania"
       ],
       "rules": {
         "accepted": false,
@@ -831,7 +1482,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": false,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -894,12 +1545,43 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "intent"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/livingincarletonplace/posts/2984029705299471",
+      "url": "https://www.facebook.com/groups/livingincarletonplace/posts/2984029705299471",
+      "title": "Holiday hours for Carleton Place bowling alley - Facebook",
+      "snippet": "7am-5pm for Penelec planned power outage Thurs. $5 per student (Dodgeball/Basketball) 11am -3pm ($3 per game & $2 shoe rental)",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Living in Carleton Place",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups (\"Penelec rate\" OR \"Met-Ed rate\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
       }
     },
     {
@@ -925,7 +1607,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -956,7 +1638,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -1018,12 +1700,43 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "keyword"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/120177544995340/posts/3115146555498409",
+      "url": "https://www.facebook.com/groups/120177544995340/posts/3115146555498409",
+      "title": "Claudia E Marcelino Garcia Jr. on Facebook: \"⚡ Need electricity? Looking to switch your current electricity provider? Or maybe you’re looking for…\"",
+      "snippet": "# Claudia E Marcelino Garcia Jr. on Facebook: \"⚡ Need electricity? Looking to switch your current electricity provider? Or maybe you’re looking for…\"\n\n⚡ Need electricity? Looking to switch your current electricity provider?\n\nOr maybe you’re looking for an opportunity to earn extra income?\n\nI can hel…",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "clsificdos lredo tx",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups (\"PPL rate\" OR \"PPL supplier\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": true,
+        "hard_exclusion": false,
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
       }
     },
     {
@@ -1049,7 +1762,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -1058,18 +1771,49 @@
       }
     },
     {
+      "context": "facebook.com",
+      "first_seen": "2026-12-22",
+      "group": "Ellwood City Facts Matter",
       "id": "https://www.facebook.com/groups/2012425809076270/posts/4738028066516017",
-      "url": "https://www.facebook.com/groups/2012425809076270/posts/4738028066516017",
-      "title": "At the Dec 7 meeting - - Facebook",
+      "last_seen": "2026-12-22",
+      "posted": "2026-12-16",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
+      "queries": [
+        "site:facebook.com/groups (\"Penelec rate\" OR \"Met-Ed rate\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "hard_exclusion": true,
+        "host": true,
+        "keyword": true,
+        "lead": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
+        "version": "233488c3f765"
+      },
       "snippet": "Ellwood Electric: $11.00 Penelec: $10.46. Penelec: 13.37 cents/kWh. Penelec: $10.46 customer charge + (383 kWh x $0.1337) = $61.67",
       "source": "Facebook",
+      "title": "At the Dec 7 meeting - - Facebook",
+      "url": "https://www.facebook.com/groups/2012425809076270/posts/4738028066516017"
+    },
+    {
+      "id": "https://www.facebook.com/groups/783473195533297/posts/2326051934608741",
+      "url": "https://www.facebook.com/groups/783473195533297/posts/2326051934608741",
+      "title": "Are there ANY from scratch / non sysco restaurants around here?",
+      "snippet": "Sysco completed its acquisition of Restaurant Depot. It's the largest food service supplier to restaurants, hotels, schools and hospitals.",
+      "source": "Facebook",
       "context": "facebook.com",
-      "group": "Ellwood City Facts Matter",
-      "posted": "2026-12-16",
+      "group": "Princess Anne, Md Locals",
+      "posted": "2026-12-21",
       "first_seen": "2026-12-22",
       "last_seen": "2026-12-22",
       "queries": [
-        "site:facebook.com/groups (\"Penelec rate\" OR \"Met-Ed rate\")"
+        "site:facebook.com/groups (\"PPL rate\" OR \"PPL supplier\") Pennsylvania"
       ],
       "rules": {
         "accepted": false,
@@ -1080,12 +1824,43 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "geography"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/446595864840090/posts/1146731144826555",
+      "url": "https://www.facebook.com/groups/446595864840090/posts/1146731144826555",
+      "title": "Anyone near south east PA have any spud poles for sale? 8ft or 12ft ...",
+      "snippet": "8' Spud Poles are $110 each, or $200 for a pair. 10' Spud Poles are $130 each, or $240 for a pair. 8' Push Poles are $130 each 10' Push Poles",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Duck Boat Mafia",
+      "posted": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups (\"PPL rate\" OR \"PPL supplier\") Pennsylvania"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "keyword",
+        "host": true,
+        "keyword": false,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "keyword"
       }
     },
     {
@@ -1111,12 +1886,43 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
         "source": "rules",
         "reason": "intent"
+      }
+    },
+    {
+      "id": "https://www.facebook.com/groups/yooperclassifiedes/posts/29539843672343422",
+      "url": "https://www.facebook.com/groups/yooperclassifiedes/posts/29539843672343422",
+      "title": "2 bedroom, kitchen with stove and refrigerator. 1 bathroom with only ...",
+      "snippet": "This is a small apartment with no laundry on site, fridge and stove provided, electric heat. Average electric bill is $100/month per penelec.",
+      "source": "Facebook",
+      "context": "facebook.com",
+      "group": "Yooper Classifieds",
+      "posted": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "queries": [
+        "site:facebook.com/groups (\"Penelec rate\" OR \"Met-Ed rate\")"
+      ],
+      "rules": {
+        "accepted": false,
+        "semantic_accepted": false,
+        "reason": "geography",
+        "host": true,
+        "keyword": true,
+        "pennsylvania": false,
+        "lead": false,
+        "hard_exclusion": true,
+        "version": "2deb1a321106"
+      },
+      "production": {
+        "accepted": false,
+        "source": "rules",
+        "reason": "geography"
       }
     },
     {
@@ -1142,7 +1948,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -1151,35 +1957,35 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/TheFrugalFind/posts/30610852688502436",
-      "url": "https://www.facebook.com/groups/TheFrugalFind/posts/30610852688502436",
-      "title": "$3.25 a strand AND no electric bill?! - Facebook",
-      "snippet": "Using an electricity rate of 34 cents per kWh, running lights for 3 hours every night for 30 days: Estimated monthly running costs: Number",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "The Frugal Find",
-      "posted": "2026-12-17",
       "first_seen": "2026-12-22",
+      "group": "The Frugal Find",
+      "id": "https://www.facebook.com/groups/TheFrugalFind/posts/30610852688502436",
       "last_seen": "2026-12-22",
+      "posted": "2026-12-17",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"Penelec rate\" OR \"Met-Ed rate\")"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": false,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": true,
-        "hard_exclusion": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "233488c3f765"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "Using an electricity rate of 34 cents per kWh, running lights for 3 hours every night for 30 days: Estimated monthly running costs: Number",
+      "source": "Facebook",
+      "title": "$3.25 a strand AND no electric bill?! - Facebook",
+      "url": "https://www.facebook.com/groups/TheFrugalFind/posts/30610852688502436"
     },
     {
       "context": "facebook.com",
@@ -1297,7 +2103,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -1328,7 +2134,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -1483,7 +2289,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -1514,7 +2320,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -1638,7 +2444,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -1700,7 +2506,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -1731,7 +2537,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -1771,16 +2577,17 @@
       "url": "https://www.facebook.com/groups/718325185183397/posts/3008794796136413"
     },
     {
-      "id": "https://www.facebook.com/groups/516361366301468/posts/1892060708731520",
-      "url": "https://www.facebook.com/groups/516361366301468/posts/1892060708731520",
-      "title": "Kevin Brinker on Facebook: \"Third party electric supplier recommendations for Lititz Looking for a third party electric supplier…\"",
-      "snippet": "# Kevin Brinker on Facebook: \"Third party electric supplier recommendations for Lititz Looking for a third party electric supplier…\"\n\nThird party electric supplier recommendations for Lititz\nLooking for a third party electric supplier?  Any recommendations and why. Thx in advance\n- Author: Kevin Bri…",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "Lititz, PA The Community Group Page",
-      "posted": "2026-12-20",
       "first_seen": "2026-12-21",
+      "group": "Lititz, PA The Community Group Page",
+      "id": "https://www.facebook.com/groups/516361366301468/posts/1892060708731520",
       "last_seen": "2026-12-22",
+      "posted": "2026-12-20",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"community choice\" OR aggregation) Pennsylvania electricity",
         "site:facebook.com/groups (\"PaPowerSwitch\" OR \"PA Power Switch\")",
@@ -1788,20 +2595,19 @@
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": false,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": true,
-        "hard_exclusion": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "233488c3f765"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "# Kevin Brinker on Facebook: \"Third party electric supplier recommendations for Lititz Looking for a third party electric supplier…\"\n\nThird party electric supplier recommendations for Lititz\nLooking for a third party electric supplier?  Any recommendations and why. Thx in advance\n- Author: Kevin Bri…",
+      "source": "Facebook",
+      "title": "Kevin Brinker on Facebook: \"Third party electric supplier recommendations for Lititz Looking for a third party electric supplier…\"",
+      "url": "https://www.facebook.com/groups/516361366301468/posts/1892060708731520"
     },
     {
       "context": "facebook.com",
@@ -1888,7 +2694,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2013,7 +2819,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2076,7 +2882,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2138,7 +2944,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2169,7 +2975,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2231,7 +3037,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2262,7 +3068,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2324,7 +3130,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2386,7 +3192,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2417,7 +3223,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2448,7 +3254,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2479,7 +3285,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2541,7 +3347,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2572,7 +3378,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2634,7 +3440,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2665,7 +3471,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2696,7 +3502,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2727,7 +3533,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2758,7 +3564,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2820,7 +3626,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2851,7 +3657,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2882,7 +3688,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2913,7 +3719,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2944,7 +3750,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -2975,7 +3781,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3006,7 +3812,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3037,7 +3843,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3068,7 +3874,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3099,7 +3905,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3130,7 +3936,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3161,7 +3967,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3192,7 +3998,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3254,7 +4060,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3285,7 +4091,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3316,7 +4122,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3347,7 +4153,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3378,7 +4184,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3409,7 +4215,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3440,7 +4246,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3502,7 +4308,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3661,7 +4467,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3692,7 +4498,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3723,7 +4529,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3754,7 +4560,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3785,7 +4591,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3816,7 +4622,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3847,7 +4653,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3878,7 +4684,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -3971,7 +4777,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -4034,7 +4840,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -4096,7 +4902,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -4127,7 +4933,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -4158,7 +4964,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -4220,7 +5026,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -4251,7 +5057,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -4282,7 +5088,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -4344,7 +5150,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -4406,7 +5212,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -4437,7 +5243,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -4468,7 +5274,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -4530,7 +5336,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -4747,7 +5553,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -4871,7 +5677,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -4933,7 +5739,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -4964,7 +5770,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -5027,7 +5833,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -5151,7 +5957,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -5275,7 +6081,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -5401,7 +6207,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -5463,7 +6269,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -5526,7 +6332,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -5682,7 +6488,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -5807,7 +6613,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -5839,7 +6645,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -6007,36 +6813,36 @@
       "url": "https://www.facebook.com/groups/1624896321094784/posts/4644057265845326"
     },
     {
-      "id": "https://www.facebook.com/groups/432845719159970/posts/1194097769701424",
-      "url": "https://www.facebook.com/groups/432845719159970/posts/1194097769701424",
-      "title": "Dick Guyer on Facebook: \"Electricity comes to town Shippensburg's electricity history began in 1901 when Jon Hosfeld generate…\"",
-      "snippet": "# Dick Guyer on Facebook: \"Electricity comes to town Shippensburg's electricity history began in 1901 when Jon Hosfeld generate…\"\n\nElectricity comes to town\nShippensburg's electricity history began in 1901 when Jon Hosfeld generated power from his dam, leading to the 1904 formation of Shippensburg G…",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "Forgotten Shippensburg",
-      "posted": "2026-12-17",
       "first_seen": "2026-12-19",
+      "group": "Forgotten Shippensburg",
+      "id": "https://www.facebook.com/groups/432845719159970/posts/1194097769701424",
       "last_seen": "2026-12-22",
+      "posted": "2026-12-17",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"high electric bill\" OR \"bill doubled\") (\"Penelec\" OR \"Met-Ed\")",
         "site:facebook.com/groups (\"Penelec rate\" OR \"Met-Ed rate\")"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": false,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": false,
-        "hard_exclusion": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "233488c3f765"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "# Dick Guyer on Facebook: \"Electricity comes to town Shippensburg's electricity history began in 1901 when Jon Hosfeld generate…\"\n\nElectricity comes to town\nShippensburg's electricity history began in 1901 when Jon Hosfeld generated power from his dam, leading to the 1904 formation of Shippensburg G…",
+      "source": "Facebook",
+      "title": "Dick Guyer on Facebook: \"Electricity comes to town Shippensburg's electricity history began in 1901 when Jon Hosfeld generate…\"",
+      "url": "https://www.facebook.com/groups/432845719159970/posts/1194097769701424"
     },
     {
       "context": "facebook.com",
@@ -6217,7 +7023,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -6372,7 +7178,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -6528,7 +7334,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -6621,7 +7427,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -6967,7 +7773,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -6998,7 +7804,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -7061,7 +7867,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -7092,7 +7898,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -7123,7 +7929,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -7217,7 +8023,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -7248,7 +8054,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -7280,7 +8086,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -7318,7 +8124,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -7349,7 +8155,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -7412,7 +8218,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -7474,7 +8280,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -7505,7 +8311,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -7536,7 +8342,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -7598,7 +8404,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -7607,36 +8413,36 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/724292992100581/posts/1901487514381117",
-      "url": "https://www.facebook.com/groups/724292992100581/posts/1901487514381117",
-      "title": "Jennifer Ann on Facebook: \"If your electric bill has felt out of control lately, 13 states just filed a major federal complaint…\"",
-      "snippet": "# Jennifer Ann on Facebook: \"If your electric bill has felt out of control lately, 13 states just filed a major federal complaint…\"\n\nIf your electric bill has felt out of control lately, 13 states just filed a major federal complaint aimed at one of the biggest reasons why.\n- Author: Jennifer Ann\n- …",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "Pittsgrove happenings",
-      "posted": "2026-12-17",
       "first_seen": "2026-12-18",
+      "group": "Pittsgrove happenings",
+      "id": "https://www.facebook.com/groups/724292992100581/posts/1901487514381117",
       "last_seen": "2026-12-22",
+      "posted": "2026-12-17",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")",
         "site:facebook.com/groups (\"Penelec rate\" OR \"Met-Ed rate\")"
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": false,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": false,
-        "hard_exclusion": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "233488c3f765"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "# Jennifer Ann on Facebook: \"If your electric bill has felt out of control lately, 13 states just filed a major federal complaint…\"\n\nIf your electric bill has felt out of control lately, 13 states just filed a major federal complaint aimed at one of the biggest reasons why.\n- Author: Jennifer Ann\n- …",
+      "source": "Facebook",
+      "title": "Jennifer Ann on Facebook: \"If your electric bill has felt out of control lately, 13 states just filed a major federal complaint…\"",
+      "url": "https://www.facebook.com/groups/724292992100581/posts/1901487514381117"
     },
     {
       "context": "facebook.com",
@@ -7670,16 +8476,17 @@
       "url": "https://www.facebook.com/groups/992491540791374/posts/41089504327329932"
     },
     {
-      "id": "https://www.facebook.com/groups/1198313975003952/posts/1696462408522437",
-      "url": "https://www.facebook.com/groups/1198313975003952/posts/1696462408522437",
-      "title": "Jennifer Ann on Facebook: \"Every PJM State Joins Together Against the Grid Operator & Why Getting All 13 PJM States on the Same…\"",
-      "snippet": "WHAT WAS FILED, AND WHERE\n\nDespite headlines describing the states as \"suing\" PJM, this is not a lawsuit in a courtroom. It is a formal complaint filed with the Federal Energy Regulatory Commission (FERC), the independent federal agency that regulates the interstate transmission and wholesale sale o…",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "Salem County News & Advocacy",
-      "posted": "2026-12-17",
       "first_seen": "2026-12-18",
+      "group": "Salem County News & Advocacy",
+      "id": "https://www.facebook.com/groups/1198313975003952/posts/1696462408522437",
       "last_seen": "2026-12-22",
+      "posted": "2026-12-17",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")",
         "site:facebook.com/groups (\"price to compare\" OR \"rate to compare\") Pennsylvania",
@@ -7691,20 +8498,19 @@
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": true,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": false,
-        "hard_exclusion": true,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "233488c3f765"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "WHAT WAS FILED, AND WHERE\n\nDespite headlines describing the states as \"suing\" PJM, this is not a lawsuit in a courtroom. It is a formal complaint filed with the Federal Energy Regulatory Commission (FERC), the independent federal agency that regulates the interstate transmission and wholesale sale o…",
+      "source": "Facebook",
+      "title": "Jennifer Ann on Facebook: \"Every PJM State Joins Together Against the Grid Operator & Why Getting All 13 PJM States on the Same…\"",
+      "url": "https://www.facebook.com/groups/1198313975003952/posts/1696462408522437"
     },
     {
       "id": "https://www.facebook.com/groups/2141454752849625/posts/4784150951913312",
@@ -7729,7 +8535,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -7791,7 +8597,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -7853,7 +8659,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -7884,7 +8690,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -7915,7 +8721,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -8048,7 +8854,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -8087,7 +8893,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -8127,16 +8933,17 @@
       "url": "https://www.facebook.com/groups/431049263271679/posts/1119581637751768"
     },
     {
-      "id": "https://www.facebook.com/groups/3220519168173285/posts/5717719285119915",
-      "url": "https://www.facebook.com/groups/3220519168173285/posts/5717719285119915",
-      "title": "Diane Herr Smith on Facebook: \"Looking for electric bill assistance for my mom who lives in Columbia. She's on a fixed income, and …\"",
-      "snippet": "# Comments\n- Miranda Eorio: I would highly suggest reaching out to CAP's utilities program here in Columbia. Here is the information: \n- Jaymie Hynes: She probably has electric heat. Another thing PPL does, is they estimate for a few months, then they do an actual reading and find out the estimates …",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "Columbia, PA Local Community",
-      "posted": "2026-12-17",
       "first_seen": "2026-12-18",
+      "group": "Columbia, PA Local Community",
+      "id": "https://www.facebook.com/groups/3220519168173285/posts/5717719285119915",
       "last_seen": "2026-12-22",
+      "posted": "2026-12-17",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"electric bill\" OR \"energy bill\") (\"Pennsylvania\" OR \"PA\")",
         "site:facebook.com/groups (\"community choice\" OR aggregation) Pennsylvania electricity",
@@ -8144,20 +8951,19 @@
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": false,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": true,
-        "hard_exclusion": false,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "233488c3f765"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "# Comments\n- Miranda Eorio: I would highly suggest reaching out to CAP's utilities program here in Columbia. Here is the information: \n- Jaymie Hynes: She probably has electric heat. Another thing PPL does, is they estimate for a few months, then they do an actual reading and find out the estimates …",
+      "source": "Facebook",
+      "title": "Diane Herr Smith on Facebook: \"Looking for electric bill assistance for my mom who lives in Columbia. She's on a fixed income, and …\"",
+      "url": "https://www.facebook.com/groups/3220519168173285/posts/5717719285119915"
     },
     {
       "context": "facebook.com",
@@ -8275,7 +9081,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -8372,7 +9178,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -8434,7 +9240,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -8528,7 +9334,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -8559,7 +9365,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -8590,7 +9396,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -8652,7 +9458,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -8683,7 +9489,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -8714,7 +9520,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -8745,7 +9551,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -8931,7 +9737,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -9086,7 +9892,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -9149,7 +9955,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -9243,7 +10049,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -9305,7 +10111,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -9367,7 +10173,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -9429,7 +10235,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -9460,7 +10266,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -9522,7 +10328,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -9553,7 +10359,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -9584,7 +10390,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -9708,7 +10514,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -9739,7 +10545,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -9894,7 +10700,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -9925,7 +10731,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -10050,7 +10856,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -10081,7 +10887,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -10205,7 +11011,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -10236,7 +11042,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -10298,7 +11104,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -10329,7 +11135,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -10361,7 +11167,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -10392,7 +11198,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -10423,7 +11229,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -10485,7 +11291,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -10516,7 +11322,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -10578,7 +11384,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -10609,7 +11415,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -10702,7 +11508,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -10733,7 +11539,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -10764,7 +11570,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -10826,7 +11632,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -10950,7 +11756,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -11012,7 +11818,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -11105,7 +11911,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -11167,7 +11973,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -11322,7 +12128,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -11384,7 +12190,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -11415,7 +12221,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -11570,7 +12376,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -11635,7 +12441,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -11728,7 +12534,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -11760,7 +12566,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -11853,7 +12659,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -11884,7 +12690,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -12256,7 +13062,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -12318,7 +13124,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -12504,7 +13310,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -12598,7 +13404,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -12664,7 +13470,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": false,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -12916,7 +13722,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -12947,7 +13753,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -12978,7 +13784,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -13072,7 +13878,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -13103,7 +13909,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -13165,7 +13971,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -13174,16 +13980,17 @@
       }
     },
     {
-      "id": "https://www.facebook.com/groups/2788876691171118/posts/29755994247365997",
-      "url": "https://www.facebook.com/groups/2788876691171118/posts/29755994247365997",
-      "title": "Flatlands Independent on Facebook: \"Energy costs keep rising. Are you eligible for a discount? Find out here:\"",
-      "snippet": "# Flatlands Independent on Facebook: \"Energy costs keep rising. Are you eligible for a discount? Find out here:\"\nEnergy costs keep rising. Are you eligible for a discount? Find out here:\n- Author: Flatlands Independent\n- Group: Flatlands Independent Group\n- Posted: 2026-12-15T10:15:26+00:00\n- Shared…",
-      "source": "Facebook",
       "context": "facebook.com",
-      "group": "Flatlands Independent Group",
-      "posted": "2026-12-15",
       "first_seen": "2026-12-16",
+      "group": "Flatlands Independent Group",
+      "id": "https://www.facebook.com/groups/2788876691171118/posts/29755994247365997",
       "last_seen": "2026-12-22",
+      "posted": "2026-12-15",
+      "production": {
+        "accepted": false,
+        "reason": "geography",
+        "source": "rules"
+      },
       "queries": [
         "site:facebook.com/groups (\"Penelec rate\" OR \"Met-Ed rate\")",
         "site:facebook.com/groups (\"PPL rate\" OR \"PPL supplier\") Pennsylvania",
@@ -13191,20 +13998,19 @@
       ],
       "rules": {
         "accepted": false,
-        "semantic_accepted": false,
-        "reason": "geography",
+        "hard_exclusion": true,
         "host": true,
         "keyword": true,
-        "pennsylvania": false,
         "lead": false,
-        "hard_exclusion": true,
+        "pennsylvania": false,
+        "reason": "geography",
+        "semantic_accepted": false,
         "version": "233488c3f765"
       },
-      "production": {
-        "accepted": false,
-        "source": "rules",
-        "reason": "geography"
-      }
+      "snippet": "# Flatlands Independent on Facebook: \"Energy costs keep rising. Are you eligible for a discount? Find out here:\"\nEnergy costs keep rising. Are you eligible for a discount? Find out here:\n- Author: Flatlands Independent\n- Group: Flatlands Independent Group\n- Posted: 2026-12-15T10:15:26+00:00\n- Shared…",
+      "source": "Facebook",
+      "title": "Flatlands Independent on Facebook: \"Energy costs keep rising. Are you eligible for a discount? Find out here:\"",
+      "url": "https://www.facebook.com/groups/2788876691171118/posts/29755994247365997"
     },
     {
       "context": "facebook.com",
@@ -13264,7 +14070,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -13793,7 +14599,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -13886,7 +14692,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -13917,7 +14723,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -14073,7 +14879,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -14104,7 +14910,7 @@
         "pennsylvania": false,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
@@ -14228,7 +15034,7 @@
         "pennsylvania": true,
         "lead": false,
         "hard_exclusion": true,
-        "version": "233488c3f765"
+        "version": "2deb1a321106"
       },
       "production": {
         "accepted": false,
